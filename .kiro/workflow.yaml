@@ -1,0 +1,48 @@
+name: Auto Duplicate File Cleaner
+description: Automatically scans Downloads folder, detects duplicate files using SHA-256 hashing, and safely removes or quarantines duplicate copies
+
+inputs:
+  - name: target_path
+    description: Path to directory to scan for duplicates
+    default: Downloads
+    type: string
+  
+  - name: mode
+    description: Execution mode (dry-run, quarantine, or delete)
+    default: quarantine
+    type: string
+    enum:
+      - dry-run
+      - quarantine
+      - delete
+
+steps:
+  - name: Check Python Installation
+    run: |
+      python --version || python3 --version
+    shell: bash
+
+  - name: Run Duplicate Cleaner (Dry Run)
+    if: ${{ inputs.mode == 'dry-run' }}
+    run: |
+      python auto-duplicate-cleaner.py --path "${{ inputs.target_path }}" --dry-run
+    shell: bash
+
+  - name: Run Duplicate Cleaner (Quarantine Mode)
+    if: ${{ inputs.mode == 'quarantine' }}
+    run: |
+      python auto-duplicate-cleaner.py --path "${{ inputs.target_path }}"
+    shell: bash
+
+  - name: Run Duplicate Cleaner (Delete Mode)
+    if: ${{ inputs.mode == 'delete' }}
+    run: |
+      python auto-duplicate-cleaner.py --path "${{ inputs.target_path }}" --delete
+    shell: bash
+
+  - name: Display Log Files
+    run: |
+      echo "Generated log files:"
+      ls -lh duplicate_cleaner_log_*.txt 2>/dev/null || echo "No log files found"
+    shell: bash
+

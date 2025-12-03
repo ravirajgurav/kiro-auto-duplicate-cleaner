@@ -1,0 +1,2187 @@
+================================================================================
+AUTO DUPLICATE FILE CLEANER - EXECUTION LOG
+================================================================================
+
+Execution Date: 2025-12-03 11:08:56
+Target Directory: C:\Users\Raviraj\Downloads
+Mode: QUARANTINE
+Total Files Scanned: 536
+Duplicate Groups Found: 2
+Total Space Saved: 875.41 KB
+
+================================================================================
+SCANNED FILES
+================================================================================
+
+File: C:\Users\Raviraj\Downloads\0MARCAWG5VJK4GIDNLXR1CR0ON (1).m3u8_in=f1d430eb9cf005a375293fc95af3c7a3__e95934c3ec345c84647d85bb8cacc9d7__1757142096__ni
+  Hash: 8344d555d9a36b810e531ba17f528fab9caa1b2492c4d854cd83299aa798a410
+  Size: 1.21 KB
+
+File: C:\Users\Raviraj\Downloads\0MARCAWG5VJK4GIDNLXR1CR0ON (3).m3u8_in=f1d430eb9cf005a375293fc95af3c7a3__e95934c3ec345c84647d85bb8cacc9d7__1757142096__ni
+  Hash: cceea1dce01278e43bab4518b85b57f29dd897c2c91bac41fbe6125694054286
+  Size: 1.21 KB
+
+File: C:\Users\Raviraj\Downloads\0MARCAWG5VJK4GIDNLXR1CR0ON (4).m3u8_in=f1d430eb9cf005a375293fc95af3c7a3__e95934c3ec345c84647d85bb8cacc9d7__1757142096__ni
+  Hash: 94f3d69daa364aa73582636c6293872148047abd47021cb502929281ba01b245
+  Size: 1.21 KB
+
+File: C:\Users\Raviraj\Downloads\0MARCAWG5VJK4GIDNLXR1CR0ON.m3u8_in=f1d430eb9cf005a375293fc95af3c7a3__e95934c3ec345c84647d85bb8cacc9d7__1757142096__ni
+  Hash: 0f8df90075daf4ed09e5669d95964d17683861985b1609bbf6db4eb0379cc423
+  Size: 1.21 KB
+
+File: C:\Users\Raviraj\Downloads\100+Days+of+Python+Check+Off+Posters.pdf
+  Hash: cf777c6383c511fefb38858bb494681f457033d656ce05a22d131978d1492fd2
+  Size: 175.72 KB
+
+File: C:\Users\Raviraj\Downloads\11unit 5 workbook.pdf
+  Hash: ab729ae7e7b6752ff98b17c68edad643977db70f1aa809c7cc4df46aac1eea90
+  Size: 610.59 KB
+
+File: C:\Users\Raviraj\Downloads\12+Rules+to+Learn+to+Code+eBook-Copyright+App+Brewery.pdf
+  Hash: 3688ed58e610f04d25aecc332448a96b0a0c6ba288f811c49b5b3b3ae85bc2ea
+  Size: 2.36 MB
+
+File: C:\Users\Raviraj\Downloads\121204016_ExamForm.PDF
+  Hash: 6cb3c1ffa407c20f9b257c9a5a985ddc801dd59ec36609fe56580651b1a3b784
+  Size: 224.41 KB
+
+File: C:\Users\Raviraj\Downloads\14lsqrc5rpmygsb.pptx
+  Hash: 94e3a4e58b5c971e735e2f06a99c66f7b59ca3e682526fba517a63fee546289e
+  Size: 14.82 MB
+
+File: C:\Users\Raviraj\Downloads\AcroRd32.exe
+  Hash: c45a454ae0d9ecf0c49dbaad0b121768d83fbd8e844789c6ea28584af4276deb
+  Size: 1.34 MB
+
+File: C:\Users\Raviraj\Downloads\AI  PR 1.pdf
+  Hash: 995b01da4cf1524b2559e8106725972939dd381744a3c4f915f5e9f59f865f18
+  Size: 407.91 KB
+
+File: C:\Users\Raviraj\Downloads\ai pr .o 2.pdf
+  Hash: af9508825e0780ffc76c68cd1c39122c1a86a808e8a85dc25e6fb751c8c2d3cc
+  Size: 414.88 KB
+
+File: C:\Users\Raviraj\Downloads\AI PR NO 5.pdf
+  Hash: 23b786d8a3c304a26f81b231fc648a544ba6ffe04522acae53101d1e2167dbc1
+  Size: 418.78 KB
+
+File: C:\Users\Raviraj\Downloads\AI PR NO 6.pdf
+  Hash: fc4877d0a54a9f5121b78486e14e3d7c2f85b9f795b9b8bfa3d5c48749bc3449
+  Size: 413.71 KB
+
+File: C:\Users\Raviraj\Downloads\AI PR.NO 3.pdf
+  Hash: 0082ea6e36c4040381ab8b53ada4d0d458f6fed7ffd20d55714d8ed1256efb1e
+  Size: 405.81 KB
+
+File: C:\Users\Raviraj\Downloads\AI PR.NO 4.docx
+  Hash: 5f9e3c7af6c7e4a01d9dd146744dcc605c5a0bf13bb0bd253a9ef95a8019ae1c
+  Size: 21.84 KB
+
+File: C:\Users\Raviraj\Downloads\AI PR.NO 4.pdf
+  Hash: 41a3f13e0d716ded04b8f1c2769a8a403db7c2db7e8ab265cf373d6f6db60221
+  Size: 414.73 KB
+
+File: C:\Users\Raviraj\Downloads\ai-unit-3-notes.pdf
+  Hash: 9d39cc29a4941bbd4a541054209b0e1a1e16ccbd2bd086a002475e86c80aa2a7
+  Size: 36.83 MB
+
+File: C:\Users\Raviraj\Downloads\ai-unit-3-ppt.pdf
+  Hash: 961712054155a100a9c17500c34957832fbc7a996b2895ae461e8ea523472678
+  Size: 844.92 KB
+
+File: C:\Users\Raviraj\Downloads\AIDSSyllabus_2024_Pattern_-_V1(8) (1)-22-24 (1).pdf
+  Hash: 0783d6e77220a9bf5ca5c3d49bd0997c9d10455acbe2446b3bb86617d9f8920c
+  Size: 743.88 KB
+
+File: C:\Users\Raviraj\Downloads\AIDSSyllabus_2024_Pattern_-_V1.pdf
+  Hash: 5e5dfc7c61c46b2a9d3d8908f96243e79e9e6c4c036de59bf362926f02ef2bac
+  Size: 786.54 KB
+
+File: C:\Users\Raviraj\Downloads\ai_engineer_roadmap_2025_v2.pdf
+  Hash: a7dfa34bdd69c851008c4caf1b596cbac4b8f972a37efffe5d0316d8d1f5ab37
+  Size: 4.21 MB
+
+File: C:\Users\Raviraj\Downloads\Anaconda3-2025.06-0-Windows-x86_64.exe
+  Hash: 00ec02d3db9a9a890002f005f5200c6557a2e72860cc9aaf00525433be30ef21
+  Size: 914.33 MB
+
+File: C:\Users\Raviraj\Downloads\Answer key Pre. sem.pdf
+  Hash: cd37145b8430cc14f6af27d0ca62058218893a5ce4576124048106ed64a4e753
+  Size: 15.67 MB
+
+File: C:\Users\Raviraj\Downloads\AR2.jpg
+  Hash: 3d8e66bef801de0a18ecd44ba2720edb375ccf1f4a0d9ced3ff09f8e3e9674c1
+  Size: 259.60 KB
+
+File: C:\Users\Raviraj\Downloads\archive (1).zip
+  Hash: 607df62f24cd9ce877df8bb937b468565df89758bffb759dff5651f78348921a
+  Size: 4.56 MB
+
+File: C:\Users\Raviraj\Downloads\archive.zip
+  Hash: 007b2bb401475c8dbbdebfa25d5becaaab9615ac6ea6e57a1880249076f57207
+  Size: 802.09 KB
+
+File: C:\Users\Raviraj\Downloads\Assignment 4.txt
+  Hash: e0184bee4d0334ba16fab10d35b943e61764f022a79a7fccf3334b008803d198
+  Size: 1.73 KB
+
+File: C:\Users\Raviraj\Downloads\Assignment 5.txt
+  Hash: 685334c9a36c5e2e04d7dff203648a5e2b2cf246cafb6dd7a772f36374d9e406
+  Size: 2.56 KB
+
+File: C:\Users\Raviraj\Downloads\Assignment 6.txt
+  Hash: 886b15471eef8d4fac132e96c95dff5cca982ba2dd6353933f757f0901e8b7af
+  Size: 1.41 KB
+
+File: C:\Users\Raviraj\Downloads\BEE Unit 5 Notes 24 pattern.pdf
+  Hash: b97580c88c5e9662250bd7d121b1d36122c81e2c5378397c9455fb0a48506113
+  Size: 119.56 MB
+
+File: C:\Users\Raviraj\Downloads\Beige Aesthetic New Year Vision Board Collage .png
+  Hash: a490b396ec2b7f28ae81cc45405f5750db42dbcc6c8f814ca804dda1e8673d7a
+  Size: 2.38 MB
+
+File: C:\Users\Raviraj\Downloads\Benchmarks-and-Metrics-for-Latency-in-AI-Processors.pptx
+  Hash: 8c116ec9963b5a04b06b030434ae3284cf0c85828e51de4a0afdf1d755880f96
+  Size: 9.98 MB
+
+File: C:\Users\Raviraj\Downloads\Benchmarks-and-Metrics-for-Latency-in-AI-Processors[1].pptx
+  Hash: 61f467eaa3ce5d44e53910a893105431963a5780bb96c345d8411b36bc19a995
+  Size: 9.22 MB
+
+File: C:\Users\Raviraj\Downloads\Blackjack_Flowchart.pdf
+  Hash: 2f1ca1406952dda00b51b46a650019a962b10386abdf35493ff276f7e6edd15f
+  Size: 35.14 KB
+
+File: C:\Users\Raviraj\Downloads\BraveBrowserSetup-BRV010.exe
+  Hash: ee9446a8255d6f988e1c14cfab00a8223a94ec59cca5ac32cd7304d7b1882b52
+  Size: 1.22 MB
+
+File: C:\Users\Raviraj\Downloads\Buildathon – Project Submission.pdf
+  Hash: 7da35f0f7ad03cd67a7274841df757422e427604ec9f586693b4d9f388bf1a0d
+  Size: 265.02 KB
+
+File: C:\Users\Raviraj\Downloads\c code raviraj.txt
+  Hash: 61be81fd3a2b73f5f3e5df69d285b6c44fa8b66947863fb605f61f5c44810e13
+  Size: 1.62 KB
+
+File: C:\Users\Raviraj\Downloads\case_study_report.docx
+  Hash: 265df4b2d6e74787c52d4a44f51de5a55d9484419dcde3f11d17a51ee39cce09
+  Size: 86.18 KB
+
+File: C:\Users\Raviraj\Downloads\case_study_report.pdf
+  Hash: 5acd55acac29304dfcd23d9bd3113b349bca102f86715d5d4a52bc88ff20a501
+  Size: 485.32 KB
+
+File: C:\Users\Raviraj\Downloads\Certificate (1).pdf
+  Hash: f596cb938bc5626b468ba7bdf7aa7a080b178ea99491a891a6f094ff2a640457
+  Size: 194.86 KB
+
+File: C:\Users\Raviraj\Downloads\Certificate (2).pdf
+  Hash: a5708ed682db71b4f8f174211cce0be28753b27731f3c8862726f9e696df76b8
+  Size: 194.86 KB
+
+File: C:\Users\Raviraj\Downloads\Certificate.pdf
+  Hash: 6a3f20234a84375fa92603d15bdb6a84a77450a05aef5044f9e0bc04dc3ebf0d
+  Size: 194.86 KB
+
+File: C:\Users\Raviraj\Downloads\Chaitanya export 3.mp3
+  Hash: 19426aa45c068ff6d7f8dbbc737dc63b85422402d9cca1d8f2e38f47bd90de76
+  Size: 8.21 MB
+
+File: C:\Users\Raviraj\Downloads\ChatGPT (Early Version for Plus, Team, Enterprise, and Edu) Installer.exe
+  Hash: 99c0fa5bf8a1e1bc23a1aecee6cde0662097bb433c6d477fe3e920092dbc8a1c
+  Size: 1.01 MB
+
+File: C:\Users\Raviraj\Downloads\Claude-Setup-x64.exe
+  Hash: 48e3b516401f70e3f9d19e183f2aeba52222df6da041dcbdbe4d0229d6233300
+  Size: 111.10 MB
+
+File: C:\Users\Raviraj\Downloads\clg id.pdf
+  Hash: daf44b848e0bf38590b90de9a1fa230effb29da10532dea5f4ac4ab3e74174cb
+  Size: 1.03 MB
+
+File: C:\Users\Raviraj\Downloads\Coding+Notebook+Sheets+to+Print.pdf
+  Hash: 051762107c30bca90d30a8ab4c1b5fd2223a9572b351fcb37899340d6a2968d7
+  Size: 346.02 KB
+
+File: C:\Users\Raviraj\Downloads\Coffee+Machine+Classes+Documentation.pdf
+  Hash: 90efe4dbc2eeab3db6838341e573c5a0f76d7647b99d308fd140c30d78cb6b33
+  Size: 159.76 KB
+
+File: C:\Users\Raviraj\Downloads\Coffee+Machine+Program+Requirements (1).pdf
+  Hash: 5bbf12ab402c01fa261fbb8be7ba618f2ccbf91e334b69176813d88532c4053e
+  Size: 67.24 KB
+
+File: C:\Users\Raviraj\Downloads\Coffee+Machine+Program+Requirements.pdf
+  Hash: f2d2dcad734fdd7c5eee3701f68f21406a404c176010850e459a13da128c7959
+  Size: 68.23 KB
+
+File: C:\Users\Raviraj\Downloads\comet_installer_latest.exe
+  Hash: 8a9f080013a19002d45eb4013c686b1801ed702e2c75b7b2f22066e62b82da51
+  Size: 14.00 MB
+
+File: C:\Users\Raviraj\Downloads\Course+Pledge+-+App+Brewery+100+Days+of+Python.pdf
+  Hash: 714a1223d514f849b21ede36e6f3ffc651e7d55a920c170fba3d8620f6db62f2
+  Size: 71.85 KB
+
+File: C:\Users\Raviraj\Downloads\CursorUserSetup-x64-1.3.9.exe
+  Hash: e6019aa5ac8b15188ebdfc2c808319af16c2af7ab575449cb1dd74944e0af05a
+  Size: 113.04 MB
+
+File: C:\Users\Raviraj\Downloads\CV_japan.docx
+  Hash: 242fe63b86deda6c4ae90dfc29f75c25e991da45e3fe35d765697ee0e0cb920c
+  Size: 26.86 KB
+
+File: C:\Users\Raviraj\Downloads\CV_japan.pdf
+  Hash: 42602d574fe8f7207c7f6d25f42a13dfea720e9d78562658ec505c093e1a83a0
+  Size: 508.26 KB
+
+File: C:\Users\Raviraj\Downloads\daily_reflection_analyzer.zip
+  Hash: 9bf3d4205e8afb66c9f66301f79a5402e4f882db420a46e8e8799604385f6164
+  Size: 4.92 KB
+
+File: C:\Users\Raviraj\Downloads\DBS-Bank-Pioneers-in-Digital-Finance-and-Transformation (1) (2).pdf.pdf
+  Hash: 8e40f2f8ebeb1154f25f4d6d9676c9598177f0e93dcff3295e13a8d1212ca2f3
+  Size: 16.85 MB
+
+File: C:\Users\Raviraj\Downloads\DBS-Bank-Pioneers-in-Digital-Finance-and-Transformation (1).pdf
+  Hash: 5db1655ee11c56e72f150c02d1c91ac1f988ef3c42998110bcce1622e3e8a226
+  Size: 1.82 MB
+
+File: C:\Users\Raviraj\Downloads\DBS-Bank-The-Digital-Transformation-Journey.pptx
+  Hash: ce9454a289d9ef3399d9ac6b0122b7e238cd96bb7d5dd54b401ee973ac52f257
+  Size: 7.03 MB
+
+File: C:\Users\Raviraj\Downloads\DBS-Bank-The-Digital-Transformation-Journey.pptx.pdf
+  Hash: 190259bb6eca1db3ed1c8aeb73dc64fadf93eeb826d0d0c1f75ab902f6f81e8c
+  Size: 3.59 MB
+
+File: C:\Users\Raviraj\Downloads\deld latency.pptx
+  Hash: d142a44ccd1fec4e56400c9fac7097222a981fa581426463458cf00302ec5437
+  Size: 10.51 MB
+
+File: C:\Users\Raviraj\Downloads\deld unit 1.pdf
+  Hash: f091d7407fdfb09d892da53fe7cdcd9985f154fcb1a7de9e204b10a8d08afad0
+  Size: 14.76 MB
+
+File: C:\Users\Raviraj\Downloads\delottie certificate.pdf
+  Hash: ed65a33edf0826f3a885820e1178dc6b8e20aa81deed96ea6ebee2b50b65ae37
+  Size: 120.53 KB
+
+File: C:\Users\Raviraj\Downloads\desktop.ini
+  Hash: b029393ea7b7cf644fb1c9f984f57c1980077562ee2e15d0ffd049c4c48098d3
+  Size: 282.00 B
+
+File: C:\Users\Raviraj\Downloads\dev-clean.tar.gz
+  Hash: 76f87d090650617fca0cac8f88b9416e0ebf80350acb97b343a85fa903728ab3
+  Size: 322.27 MB
+
+File: C:\Users\Raviraj\Downloads\DiscordSetup (1).exe
+  Hash: fb056cf93f10f3a8bf529e153739b7cccf1dcf982a5a7027f76a21346c83af15
+  Size: 114.68 MB
+
+File: C:\Users\Raviraj\Downloads\DiscordSetup.exe
+  Hash: 81859e4cb07878af7437ff0c442523cc3ffb4632ea8ade930bdb4d2ec868e68b
+  Size: 113.88 MB
+
+File: C:\Users\Raviraj\Downloads\Document1 (1).pdf
+  Hash: df13086c744bcf7e780dec58c0739e18ba7c1f36166aaaa8261e643fa37cb24e
+  Size: 512.71 KB
+
+File: C:\Users\Raviraj\Downloads\draw.io-27.0.9-windows-installer.exe
+  Hash: 646c2039af6320bcab4932a0dc2870d510e57f82d0edb9e3450a4d4f5a66809f
+  Size: 110.44 MB
+
+File: C:\Users\Raviraj\Downloads\ds 2 codeUnit-3.pdf
+  Hash: 3b824665e4a9e10208be21b8bb69cef28596b07aa99210ce53b0a6d8708e1f28
+  Size: 1.67 MB
+
+File: C:\Users\Raviraj\Downloads\DS PR 3 RAJ.pdf
+  Hash: c74bcbdcf154ca707863866eec188fae533a69083136ecc7923e4f99f0e920cc
+  Size: 122.02 KB
+
+File: C:\Users\Raviraj\Downloads\DS PR 7 RAJ.pdf
+  Hash: ac99ffa10a14f94fc68261d42655a967531c72c616ffc9ee29f2b2c67a4335c9
+  Size: 33.86 KB
+
+File: C:\Users\Raviraj\Downloads\ds pr.no 3.docx
+  Hash: 0dea2c90e61059a32be4796aca03724692cd00510b3467bcfe6efb3bcc3749e5
+  Size: 20.96 KB
+
+File: C:\Users\Raviraj\Downloads\DS pr.no 6 RAJ.pdf
+  Hash: 37102df8ef95f65ac513fe3bb0efe2f8f02665ee36904cc54232ba0a479307ed
+  Size: 226.23 KB
+
+File: C:\Users\Raviraj\Downloads\DS pr.no 6.docx
+  Hash: f0f11418fa208e7e3b153c641b9d9dc5b93847468f0e149a65e536895f3a9a80
+  Size: 20.51 KB
+
+File: C:\Users\Raviraj\Downloads\DS PR.NO 7.docx
+  Hash: 51b8c4c16d913cd99a33cc978f7f62458bffa5ea466e945ab5589f53526128bf
+  Size: 47.15 KB
+
+File: C:\Users\Raviraj\Downloads\DS PRATICAL NO 8 RAJ.pdf
+  Hash: a101f548902b92968bd0846f767aa2f40da3e7f71496205fe78e5b289f79fff1
+  Size: 59.84 KB
+
+File: C:\Users\Raviraj\Downloads\DS PRATICAL NO 8.docx
+  Hash: 231b5d676586288aa7558f0568451d04e725ba510b4f55d655311a1449763a13
+  Size: 19.07 KB
+
+File: C:\Users\Raviraj\Downloads\ds Unit 3.pdf
+  Hash: 9eb2af0d83eb27dee9bc69c26eabc433c0ba973af73028ebd4d80c66dc461dda
+  Size: 748.81 KB
+
+File: C:\Users\Raviraj\Downloads\ds Unit-4.pdf
+  Hash: 800411bcea19f102fe471a78f70889866fd9e0d57ea0125f2c91317fbb86e60e
+  Size: 1.74 MB
+
+File: C:\Users\Raviraj\Downloads\dsa_assesment_unit1_updated.pdf
+  Hash: bd18a1b68429ccedc397837d25877fa8f94f691051e2279cc6d9c1f7a5371ecc
+  Size: 315.24 KB
+
+File: C:\Users\Raviraj\Downloads\DSA_TopicWise_Notes.zip
+  Hash: 3d52eef105f98a139ae15ee3e7f0ffe9216cf8a10b242f95ecd569aa19d7c23b
+  Size: 12.55 MB
+
+File: C:\Users\Raviraj\Downloads\DTI (1).pdf
+  Hash: 8be9d24647671ab77445f88a002dd3ec1fbc60b70457b09684bba32523207f2f
+  Size: 711.60 KB
+
+File: C:\Users\Raviraj\Downloads\EG PRELIM EXAM PAPER (PANCHAL RAJKUMAR).pdf
+  Hash: 7549688dab02d635d554c4c4379bc055a9e535c45b4afd2af3329da6f75dd7d5
+  Size: 311.16 KB
+
+File: C:\Users\Raviraj\Downloads\Exam Notice(1).pdf
+  Hash: f9f4040de057021fee7637b75a4db4da8448b13cd2444bec60e74afda7e8704d
+  Size: 271.49 KB
+
+File: C:\Users\Raviraj\Downloads\EXIT.mp4
+  Hash: 712f262805aecce88da402b4016e1592ca5d633f22c8613d2a7cd278b8181444
+  Size: 829.92 KB
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build.zip
+  Hash: 04861d3339c5ebe38b56c19a15cf2c0cc97f5de4fa8910e4d47e5e6404e4a2d4
+  Size: 87.96 MB
+
+File: C:\Users\Raviraj\Downloads\FPL_Lab_Practicals.pdf
+  Hash: 6154beb7db60a1b9e821fbbb1815118ab208ee77c9f0fe57937a0bb3a444a66f
+  Size: 85.46 KB
+
+File: C:\Users\Raviraj\Downloads\FreeNotebook.pdf
+  Hash: 0b54e232605919be85291be9c4f8995ec877d0af98223b684ba218efbc3013d3
+  Size: 297.56 KB
+
+File: C:\Users\Raviraj\Downloads\front.txt
+  Hash: 61857ce3ddd612594239846dc582714114c3278bb33c5cda5fab8faff1a6abf3
+  Size: 18.84 KB
+
+File: C:\Users\Raviraj\Downloads\Gemini_Generated_Image_szsqdgszsqdgszsq.png
+  Hash: c8723613fc95cd21738353055d3a5493239f36aa71f113fce801e31fd9e1132f
+  Size: 957.50 KB
+
+File: C:\Users\Raviraj\Downloads\generated-image.png
+  Hash: be95469e7314552e2fed070ce0246f621571d7f607ef584ce4a615d779248e82
+  Size: 551.88 KB
+
+File: C:\Users\Raviraj\Downloads\Git-2.50.1-64-bit.exe
+  Hash: 47fe1d46dbb7111f6693b04a8bd95fc869ce2062df7b4822b52849548fb457e4
+  Size: 67.70 MB
+
+File: C:\Users\Raviraj\Downloads\Git-2.51.0-64-bit.exe
+  Hash: 843037416371600a7f289be8fe2b2224afe1c1bb0736bbab7b3ff393e6a7aaf2
+  Size: 61.70 MB
+
+File: C:\Users\Raviraj\Downloads\GitHubDesktopSetup-x64.exe
+  Hash: 3c1ce277a9d53c58954da4f0bb1935e2f9461fecb753bfb1197c299b23f9a978
+  Size: 161.63 MB
+
+File: C:\Users\Raviraj\Downloads\Hackathon Submission Draft.docx
+  Hash: b86a7d83a441071c16faacf16435fa13d805b01882c5668b5ac14a656bc18393
+  Size: 20.17 KB
+
+File: C:\Users\Raviraj\Downloads\Hackathon Submission Draft.pdf
+  Hash: 76c73e964349fc74a8d84dc6afb500fca396d1ae2b75f94dabfe103a98ae59ee
+  Size: 128.20 KB
+
+File: C:\Users\Raviraj\Downloads\Harmony-in-the-Self-and-with-the-Body (1).pptx
+  Hash: f674e0c41e39e672c48d5b6ce64d8b1fcfb05c28508ebe19f24aad8124c9aaf8
+  Size: 2.51 MB
+
+File: C:\Users\Raviraj\Downloads\Harmony-in-the-Self-and-with-the-Body (2).pptx
+  Hash: 7f9cdc33f1e07245cb72536c82519412485777f2f5d3d7800b3e1f0422cb3153
+  Size: 9.90 MB
+
+File: C:\Users\Raviraj\Downloads\Harmony-in-the-Self-and-with-the-Body.pptx
+  Hash: 8fb60bcfc5f472284726836559629ca2c8cb9ebf31e15991fcb2429ddc200912
+  Size: 3.18 MB
+
+File: C:\Users\Raviraj\Downloads\hirst-painting-start.zip
+  Hash: 72144130aee834e3f74b801f7fedb10a2003206bcda713738e16fc3a1c326032
+  Size: 19.05 KB
+
+File: C:\Users\Raviraj\Downloads\HTML Level 2 (Qs).pdf
+  Hash: 98b3460de0d79d068e434487d60c9e4edc2071589199a8fae7d8945269a40690
+  Size: 115.10 KB
+
+File: C:\Users\Raviraj\Downloads\image (1).png
+  Hash: 67d3f6a87bb17d6235547e6a7cf62a787c1f4bff6bdcfe5ab46d8b8afc6ad49c
+  Size: 1.45 MB
+
+File: C:\Users\Raviraj\Downloads\image (2).png
+  Hash: 2a806950a42dfd9073dca121c8d480ef888026f1d7f79faeb1ac6e4e12bc8f0d
+  Size: 1.44 MB
+
+File: C:\Users\Raviraj\Downloads\image.png
+  Hash: ae8b8dc1b1cb8c4dc066646d7e95d17c8be7a070226cf79f0017e8b36367394d
+  Size: 1.74 MB
+
+File: C:\Users\Raviraj\Downloads\important questions.docx
+  Hash: 49ef8a38d5c44bd6e10ee4e2f4373757fa44e914fc0809a4e667ad5dd2212e36
+  Size: 11.55 KB
+
+File: C:\Users\Raviraj\Downloads\Install-GooglePlayGames-Beta.exe
+  Hash: 82dbcac15a3a86d4bb04e189e02acf77647844af18e346c836b0d9796b38c69d
+  Size: 23.74 MB
+
+File: C:\Users\Raviraj\Downloads\INTO VIDEO.mp4
+  Hash: 6dbe206846dfe32a70d25d309ce69690f077d7bd4567e2ee4a13c50f59a0e7b7
+  Size: 3.91 MB
+
+File: C:\Users\Raviraj\Downloads\INTRO.mp4
+  Hash: 5fd32aff7e37febd2bd6bdcc5be9275068f6c3fc0a262a05f5d2e19aa74ddb96
+  Size: 25.13 MB
+
+File: C:\Users\Raviraj\Downloads\JSPM (1).docx
+  Hash: 05933eb577ad001b4b59ec16212690d91bf529d984bb7ce03c628319f3f6509d
+  Size: 40.24 KB
+
+File: C:\Users\Raviraj\Downloads\KrishiAI-AI-Agriculture-Advisor.pdf
+  Hash: a3dc8db2528d055d5543ec1883367343857ae47ff04aaf4c54249a4cd2c0b3ce
+  Size: 1.12 MB
+
+File: C:\Users\Raviraj\Downloads\KrishiAI-AI-Agriculture-Advisor.pptx
+  Hash: f5ccd80f3c90e9036164ee6c3a6a674a7d242c17fcb77aa0c829a59789e68f17
+  Size: 16.42 MB
+
+File: C:\Users\Raviraj\Downloads\KVGurav_Book (1).pdf
+  Hash: 5d024565ebf4ff791ad9cfb09c9a614c8a386687fb86a40a94f2b987f0d0f0c1
+  Size: 50.71 MB
+
+File: C:\Users\Raviraj\Downloads\KVGurav_Book-8-25.doc
+  Hash: 849749a2f8f5601377d583da6dc34d31fc4d4745f4402f056cd527cde21126b7
+  Size: 56.31 MB
+
+File: C:\Users\Raviraj\Downloads\KVGurav_Book-8-25.pdf
+  Hash: d2734a33cb316ef2e31330ae3234e8beb7838f030f0ddb85c79323959eb426a8
+  Size: 73.67 MB
+
+File: C:\Users\Raviraj\Downloads\local-9.2.8-windows.exe
+  Hash: 1844bf9698a66e78533da8c4bb60d8a760b402c75c22eb0a6489e44b435f91f3
+  Size: 708.11 MB
+
+File: C:\Users\Raviraj\Downloads\M II Unit I  1.1 Reduction Formulae.pdf
+  Hash: a3873c325aa4114dfaec01385e6b81b08a88b0764330a816d38b21cc2424b0aa
+  Size: 7.09 MB
+
+File: C:\Users\Raviraj\Downloads\M-I.Solution(2023-III).pdf
+  Hash: cef1dfc542ea97683247f548471d435f370edd553473bcfef1a5af5107498ee2
+  Size: 5.62 MB
+
+File: C:\Users\Raviraj\Downloads\M-I.Solutions(2019).pdf
+  Hash: 8ddaa9f3a2cfcf31c748b9b2302ebdf11f463c4ee9a157d1008dc294ad2dc769
+  Size: 18.62 MB
+
+File: C:\Users\Raviraj\Downloads\M-I.Solutions(2022).pdf
+  Hash: 41780bf54c4fd3dd45936a3dfd06fd2e5bea5e4cc6450021b3066575b356caa6
+  Size: 10.01 MB
+
+File: C:\Users\Raviraj\Downloads\M-I.Solutions(2023-I).pdf
+  Hash: 0bdd8edbd1961dbebd401ad6fc577e6f1baa7c17945b92db271e08becc35aba6
+  Size: 9.11 MB
+
+File: C:\Users\Raviraj\Downloads\M-I.Solutions(2023-II).pdf
+  Hash: e69c33d6a65617f4fd78396d2d3a439a95004c65f5d28fb9316fe853864ccd3d
+  Size: 1.34 MB
+
+File: C:\Users\Raviraj\Downloads\marketplace-100_Days_of_Code_-_The_Complete_Python_Pro_Bootcamp-9.zip
+  Hash: f95d2796d5be7f821b214c272c53564962fe259053ffe87e3a084dd5be39d930
+  Size: 121.75 KB
+
+File: C:\Users\Raviraj\Downloads\Microsoft.Management.Deployment.winmd
+  Hash: dd314ac319bcf2e9babe336c727a4051f9ee1f8f8544bedfdb4967e9d83c5420
+  Size: 30.91 KB
+
+File: C:\Users\Raviraj\Downloads\mingw-get-setup.exe
+  Hash: aab27bd5547d35dc159288f3b5b8760f21b0cfec86e8f0032b49dd0410f232bc
+  Size: 84.50 KB
+
+File: C:\Users\Raviraj\Downloads\MTSKPY_WORKORDER_MK26111085928_19Sep2025.pdf
+  Hash: 1feeae8b70b7d15562e8befe0e5127e03dd4a0364a907046e3e1bed9c871ef08
+  Size: 6.29 KB
+
+File: C:\Users\Raviraj\Downloads\myfunnyname.html
+  Hash: dcc9fabc89d96c80504f34d1d3602a1601d9789a057359036396026889da3cd8
+  Size: 5.66 KB
+
+File: C:\Users\Raviraj\Downloads\mysql-installer-web-community-8.0.43.0.msi
+  Hash: 7be76632a593b46abf7d0b99aa0fae495715ab6092142b1892634769abbe4566
+  Size: 2.14 MB
+
+File: C:\Users\Raviraj\Downloads\Notes- Unit 2-20251016.zip
+  Hash: c804e2e5505ffc2d19cbf552e275a4a9bb06c1bd51483af9f5a7c029b14d3943
+  Size: 2.16 MB
+
+File: C:\Users\Raviraj\Downloads\oop-coffee-machine-start.zip
+  Hash: 1abe9ff83654e68dafeecba00827b42e3382ecca38e3b74a2003d7ea6e7d8bda
+  Size: 2.03 KB
+
+File: C:\Users\Raviraj\Downloads\os u3 workbook question.txt
+  Hash: f38248b76847b1057cd2a7234609417f9888f838eb110fda617ed4a1af02d5a3
+  Size: 6.36 KB
+
+File: C:\Users\Raviraj\Downloads\os unit 1 workbook (1).pdf
+  Hash: a51f2d6fb768219f43dfed5046fe417ff941fd6cddc5c1096b4f3b373ed01a88
+  Size: 189.02 KB
+
+File: C:\Users\Raviraj\Downloads\os unit 1 workbook.pdf
+  Hash: a51f2d6fb768219f43dfed5046fe417ff941fd6cddc5c1096b4f3b373ed01a88
+  Size: 189.02 KB
+
+File: C:\Users\Raviraj\Downloads\os Unit III Address Space.pdf
+  Hash: 2e4ce8295cb02cf28275c5ad202cc86ed11e63f1aab81c1d478a03317a9d2c5c
+  Size: 63.66 KB
+
+File: C:\Users\Raviraj\Downloads\OS Unit III Question Bank.docxupdated.pdf
+  Hash: 573a42177ee5ae7a2a23ac90328efd554f8e6153bc0882e375a48fdc8389db3e
+  Size: 664.21 KB
+
+File: C:\Users\Raviraj\Downloads\OS Unit III workbook.docxupdated.pdf
+  Hash: 5116402c5f60641e69449a767a87300492aae61659b803e4209e4abe3a594dad
+  Size: 665.02 KB
+
+File: C:\Users\Raviraj\Downloads\p1a.pdf
+  Hash: 9402aea2afdb98ecca971b7bca56225ba822e72d6bd9d9a51b5447426f699198
+  Size: 414.08 KB
+
+File: C:\Users\Raviraj\Downloads\p1b.pdf
+  Hash: 97af6eaa59ac136dd611dcb64f1c5ac11396d6aadbfca49c5198d09a830948a0
+  Size: 407.51 KB
+
+File: C:\Users\Raviraj\Downloads\p2.pdf
+  Hash: 5418652ce267a66942be81843a2e3d10d773e2dd6594dd831b5ba62fdd3e6f65
+  Size: 409.00 KB
+
+File: C:\Users\Raviraj\Downloads\p4.docx
+  Hash: 689cdb4563d38d737792c8e9f91b87f1370d271cdcc632988aa71ac7d9a1b6c4
+  Size: 19.96 KB
+
+File: C:\Users\Raviraj\Downloads\p4.pdf
+  Hash: ec9b6550c6e7f93bc622a517213bb42b1a4a6792e18b95d220699b111587a390
+  Size: 411.33 KB
+
+File: C:\Users\Raviraj\Downloads\p5.docx
+  Hash: ecdfcccc64857261f4cfa33e0001684b7fe4dd82f76e8704c8a97b6253fb7989
+  Size: 20.92 KB
+
+File: C:\Users\Raviraj\Downloads\p5.pdf
+  Hash: 2d732fffdcc29525f43b6b336a1f1b7456e5f16c5a2e93af6cdc3f2f6a8a81df
+  Size: 127.67 KB
+
+File: C:\Users\Raviraj\Downloads\payment-receipt.pdf
+  Hash: 000dc371eb33681dd6ff7dcab60ece50f8e968cccd6c30cf8cfdbd1a5eaf4b41
+  Size: 19.09 KB
+
+File: C:\Users\Raviraj\Downloads\Perplexity Setup 1.1.3.exe
+  Hash: 0ad69798d88dc1ca4c004adb5409c23e2f96d8df4cc4a759f7244cdcf1183045
+  Size: 162.79 MB
+
+File: C:\Users\Raviraj\Downloads\photo_2024-12-16_23-32-56.jpg
+  Hash: 267bdc3c2abaccb7d1b9406dafa42efbc18e5890523ff4246a49179a0e384447
+  Size: 159.74 KB
+
+File: C:\Users\Raviraj\Downloads\photo_2024-12-16_23-33-10.jpg
+  Hash: 3c1dd0316400fb3e6a57a67fddccbafdf10faec5116fbe89f5d6582ab9018fda
+  Size: 92.08 KB
+
+File: C:\Users\Raviraj\Downloads\photo_2025-08-03_22-52-21.jpg
+  Hash: e0145908f17f427cffb57c619c00b6aa8ac0c0553a98f1a2cc41216c8db22b1d
+  Size: 54.78 KB
+
+File: C:\Users\Raviraj\Downloads\photo_2025-11-28_00-15-51.jpg
+  Hash: 1af9ea42dd7169e3d9647ad77a35945a068f6fe741fdb747c8f4c2f78a736ec7
+  Size: 181.73 KB
+
+File: C:\Users\Raviraj\Downloads\Pi7_Passport_Photo.jpeg
+  Hash: f21d1492aa7a577008e30a3f0886774a8b9bc52f090f095a1cdb0b7a48794dbc
+  Size: 141.43 KB
+
+File: C:\Users\Raviraj\Downloads\power of subconsiocu book
+  Hash: 2211d6cdea68e22ad7567dc9c4f90e9b9db1f0cee34ac849d6289f279d7d643d
+  Size: 1.15 MB
+
+File: C:\Users\Raviraj\Downloads\power of subconsiocu book.pdf
+  Hash: b07dc5278111076a021e81bff8f87d113cfa948b738dd6f7006eb25c648f9018
+  Size: 1.14 MB
+
+File: C:\Users\Raviraj\Downloads\pps unit 4 notes.pdf
+  Hash: 4ee0d8bffa2d6cfb031371a8972e6a0f52736f99ed67144661d0cb765a51555a
+  Size: 16.24 MB
+
+File: C:\Users\Raviraj\Downloads\PPS_LAB_Manual.pdf
+  Hash: 36f84a6d901ac11d90207e61cd9bdc7a5551cc30b11571adcac7b4bc45ff7fad
+  Size: 633.16 KB
+
+File: C:\Users\Raviraj\Downloads\PPS_Unit-1_Notes_SBS.pdf
+  Hash: 2e2acb56db61209323c7ef2e1f22e5d6fd2700ba9a1adc66d3b4cf05cd60c07f
+  Size: 13.59 MB
+
+File: C:\Users\Raviraj\Downloads\PPS_Unit-2_Notes_SBS.pdf
+  Hash: 857a2ae8831c457411acbdcabb0bc4c59e12f644d8fd39f0dbfe577c4ec1f2b0
+  Size: 33.73 MB
+
+File: C:\Users\Raviraj\Downloads\PPS_Unit-3_Notes_SBS.pdf
+  Hash: 52a8598bb3d2de3aaac2c8c162781155cd9de453aab34c50f6f33b91aa28dc0a
+  Size: 24.48 MB
+
+File: C:\Users\Raviraj\Downloads\PPS_Unit-5_Notes_SBS.pdf
+  Hash: 4dc2fd5bcd550fd32bcddd622d7f1e3231cf88bad9042d65eec20a32e43a491d
+  Size: 15.52 MB
+
+File: C:\Users\Raviraj\Downloads\PR 1(a)(Group A).docx
+  Hash: ac66a6bb65260d6326ce983a18403b2f0dd6c9a839d1f9109b303524fec7c00a
+  Size: 13.93 KB
+
+File: C:\Users\Raviraj\Downloads\PR 1(b)(Group A).odt
+  Hash: 30c18520f1c45bb7aea6240829936e1f1035b8ed4b32811666647d2d44521db5
+  Size: 13.43 KB
+
+File: C:\Users\Raviraj\Downloads\PR 2 (Group A).docx
+  Hash: bd11f57159e5b836b2bf29c2002ebf4987a58d739b7cbd11d1445667f7e919ba
+  Size: 12.62 KB
+
+File: C:\Users\Raviraj\Downloads\PR 3(Group A).docx
+  Hash: c5f03532b768fdcbc54fa9714885534e53e837ef3929b919997b63e01dc329af
+  Size: 12.76 KB
+
+File: C:\Users\Raviraj\Downloads\PR 4(Group B) (1) .docx
+  Hash: 457daeb8590baa336a43c025b0174bcf41aefedd92cb03751e29e86b4be7d962
+  Size: 10.49 KB
+
+File: C:\Users\Raviraj\Downloads\PR 4(Group B) (1) .pdf
+  Hash: 0b563308f38f2e5fb01304fcd9329f39bdbfc481893ac6970b24455b9b2647c9
+  Size: 133.25 KB
+
+File: C:\Users\Raviraj\Downloads\PR 4(Group B).docx
+  Hash: fac8d903dc2e1c09ed72bb842da0cfe1eef5f6f53ac1cc73d080d5858d70895e
+  Size: 14.54 KB
+
+File: C:\Users\Raviraj\Downloads\PR 5 (Group B) (2) .pdf
+  Hash: 55f3744c449782525da2e9301bac94f01410de265fc5e031580da306e5c1bdee
+  Size: 123.41 KB
+
+File: C:\Users\Raviraj\Downloads\PR 5 (Group B).docx
+  Hash: c1964888858fad6077a5bc33a2b69dcfaf029248b49fec5018d5913d6fa79d90
+  Size: 16.54 KB
+
+File: C:\Users\Raviraj\Downloads\PR NO 9 DS RAJ.pdf
+  Hash: 89641bdb318eae5e5ab99d166f3cd0de15e2dcccb9cb0c0965bc958d23d5eff9
+  Size: 20.32 KB
+
+File: C:\Users\Raviraj\Downloads\PR NO 9 DS.docx
+  Hash: 9ca849efdf47b9bb37368f7140f0f14b955c0eb44c03e42af17a21b72fc6a33d
+  Size: 16.20 KB
+
+File: C:\Users\Raviraj\Downloads\PR+5+(Group+B)+(2)+.docx
+  Hash: 776f15d4941accc5b30ed0f1e76d976dfc2605b7227f9e7b2d565556d89fcb1b
+  Size: 10.53 KB
+
+File: C:\Users\Raviraj\Downloads\pract 2b G_.docx
+  Hash: 282648e552bd0c0889a10fe866aef77b1e362088eea87b250aad7700a6b502ab
+  Size: 8.26 KB
+
+File: C:\Users\Raviraj\Downloads\practical 2 grp A.docx
+  Hash: 712e1a8b482feece9c09a76e743e53351dffac1260d4f1d9ba920722811d370d
+  Size: 18.07 KB
+
+File: C:\Users\Raviraj\Downloads\practical 2 grp A.pdf
+  Hash: 65a7ec6fa9a868099fb8a19ac1fa9bccad675696ef175f7cd7f71562c020d7aa
+  Size: 105.30 KB
+
+File: C:\Users\Raviraj\Downloads\Pratical 1 A.docx
+  Hash: 36f0752faa43b6a9fc207beb3490677ae2a0c9bdce9f1d8c5ee85e8039a4d241
+  Size: 9.31 KB
+
+File: C:\Users\Raviraj\Downloads\Pratical 1 A.pdf
+  Hash: b5dc59e3077b4ba2d1de01fa82963dc47ab7fdee1aca92a7659072bba3367020
+  Size: 182.59 KB
+
+File: C:\Users\Raviraj\Downloads\Pratical 2 !.docx
+  Hash: a9471145d42038b78138a1ef1f3a568657a972d5bb7da14fe870ededbde5dd3b
+  Size: 17.87 KB
+
+File: C:\Users\Raviraj\Downloads\Pratical 2 !.pdf
+  Hash: e1ca5743302819da8c5ec2687a7976265d9485d73b0a45c0f907071fd6cfe152
+  Size: 138.01 KB
+
+File: C:\Users\Raviraj\Downloads\pycharm-community-2024.3.2.exe
+  Hash: 298d7ba5b43bb2b25047cd43537c8490cf2977388929626076b54e8b40438ebf
+  Size: 569.03 MB
+
+File: C:\Users\Raviraj\Downloads\pycharm-community-2025.1.exe
+  Hash: 98ec3bd4c88949d5caf6519332b386ed35dceb9af5f5f5c56790efa37507cc5f
+  Size: 620.19 MB
+
+File: C:\Users\Raviraj\Downloads\Python+Syntax+Cheat+Sheet+Booklet+v2.pdf
+  Hash: 68e8c90fe4defcd28407a838a08bad2766396476cdde2a1c2d11b7ce85cd68a4
+  Size: 272.58 KB
+
+File: C:\Users\Raviraj\Downloads\python-3.11.9-amd64.exe
+  Hash: 5ee42c4eee1e6b4464bb23722f90b45303f79442df63083f05322f1785f5fdde
+  Size: 25.00 MB
+
+File: C:\Users\Raviraj\Downloads\python-3.13.1-amd64.exe
+  Hash: 6b33fa9a439a86f553f9f60e538ccabc857d2f308bc77c477c04a46552ade81f
+  Size: 27.36 MB
+
+File: C:\Users\Raviraj\Downloads\python-3.13.3-amd64.exe
+  Hash: 698f2df46e1a3dd92f393458eea77bd94ef5ff21f0d5bf5cf676f3d28a9b4b6c
+  Size: 27.31 MB
+
+File: C:\Users\Raviraj\Downloads\python-3.13.5-amd64.exe
+  Hash: c1cb40978b28f696b111c36034a1bdeda17d25e35c74a08ef5e5ff405a63fc20
+  Size: 27.50 MB
+
+File: C:\Users\Raviraj\Downloads\pythongamereebrogs.json
+  Hash: 87181c84bdc77bd5f44d1630e6610b1f473931465e3c4aaeabaeb639995d53ae
+  Size: 30.35 KB
+
+File: C:\Users\Raviraj\Downloads\Question Bank Pre End Sem Exam Data Structures.pdf
+  Hash: b77c057c1f7ba6ae410fdd8b9782cadd62d73171e8c8a826ed01bc32ba186c95
+  Size: 486.83 KB
+
+File: C:\Users\Raviraj\Downloads\Question of ai.txt
+  Hash: e839e84039ecce86c9e8546e45586326b1bcad83bfd3acac95d274ee3f1cc25c
+  Size: 6.52 KB
+
+File: C:\Users\Raviraj\Downloads\quiz-game-start.zip
+  Hash: afbb8274a8b252f2bdd0987683b04d5218f61d7a8314d99bff2b045ede6ed3a1
+  Size: 995.00 B
+
+File: C:\Users\Raviraj\Downloads\Reeborg+World+Tests.zip
+  Hash: 522c364955e6d484598f7de9d7b0f1af7046af5c14835195cbbd8a69e05e954e
+  Size: 3.34 KB
+
+File: C:\Users\Raviraj\Downloads\resume_writer_27_11_2025__11_59_25_pm.txt
+  Hash: 7deb8d3e12330d9ed55c2d6fbeda22331b63e0248c796fd75974865b0505ea80
+  Size: 3.50 KB
+
+File: C:\Users\Raviraj\Downloads\rich-dad-poor-dad.pdf
+  Hash: c06493b9a1c57b5f45cf6ea9e52a660898bd66318fedaecad4b5f2088d2b524a
+  Size: 10.44 MB
+
+File: C:\Users\Raviraj\Downloads\S.E. 2024 PATTERN ENDSEM TIMETABLE WINTER SESSION 2025 (1).pdf
+  Hash: a1bd10c5d5bc0d8cc5c9ae2e304d5b99fdadcda090adf9acf3e9cea59864bc6a
+  Size: 87.72 KB
+
+File: C:\Users\Raviraj\Downloads\Scene 1.jpg
+  Hash: 0443c755573ddc0de8fe7096b8f597562f4056abde129129e5081595b93385cc
+  Size: 109.65 KB
+
+File: C:\Users\Raviraj\Downloads\Screenshot 2025-09-06 195140.png
+  Hash: 60d2b7ab6198b83207aa1323e16d9e9ab3053c203fc1b007f0cbfce58511faf6
+  Size: 48.78 KB
+
+File: C:\Users\Raviraj\Downloads\SE-AI IMP question bank for end term exam.pdf
+  Hash: e159ca07fdc748fafa04b76e7cb0dabac381044e939057a1458456b306ff5b0b
+  Size: 47.62 KB
+
+File: C:\Users\Raviraj\Downloads\Sept_2024.pdf
+  Hash: d15e6d474aaad8ad98a356e6a70f472feede4459725f84a256d43aa70a9e430b
+  Size: 18.29 KB
+
+File: C:\Users\Raviraj\Downloads\SMAI_Workshop_Notes.pdf
+  Hash: 4a0c8c3fb60e6186f86938b2333f9671007e391aeea6dc8113789b8d259dffa8
+  Size: 13.02 MB
+
+File: C:\Users\Raviraj\Downloads\Smart-Dustbin-A-Step-Towards-Clean-Cities (1).pptx
+  Hash: c8ea3a011450437f8ac9c72d2a174a6ef08df4839080d87adfbac51cfb6f71f4
+  Size: 12.95 MB
+
+File: C:\Users\Raviraj\Downloads\Solution+-+Hangman+Flowchart+1.png
+  Hash: 20f9d66be4fd09b5e81fb5cdc71afffaec9fe06a89863c7df6860b7bfb9cff6f
+  Size: 264.82 KB
+
+File: C:\Users\Raviraj\Downloads\SpringPad’s Company Comparison & Stock Selection Deep Research Prompt.pdf
+  Hash: d073300bca03b64aab52ab8d6bfb32665a9a12d9d036952fa6e8c67f2e36da5a
+  Size: 435.28 KB
+
+File: C:\Users\Raviraj\Downloads\SpringPad’s Comprehensive Stock Analysis Prompt.pdf
+  Hash: cad3b1512b6e4168348a0b6dba9fc3fcb3d8e9e3675c7aa0e1c815055466b998
+  Size: 472.38 KB
+
+File: C:\Users\Raviraj\Downloads\SpringPad’s Growth Sector Deep Research Report Prompt.pdf
+  Hash: e9bac53089335864f32336f7ab1604fb389b0011020777d0920a727a03851bea
+  Size: 281.19 KB
+
+File: C:\Users\Raviraj\Downloads\SpringPad’s News & Sentiment Analysis Prompt for Portfolio Monitoring.pdf
+  Hash: 653eeb5283c1a09d0636849dd5e06507753fc2edc60077911c6670ac146aa103
+  Size: 318.77 KB
+
+File: C:\Users\Raviraj\Downloads\SpringPad’s Technical Analysis Prompt.pdf
+  Hash: d950fb86106b598f3b50717f5237f9a6f13a8ab5d270c1ff1615e38c56d765dd
+  Size: 245.31 KB
+
+File: C:\Users\Raviraj\Downloads\SQL (OneShot)-20250918T192320Z-1-001.zip
+  Hash: 65d5838f6ce19c5c07a414e3eead20b3ca5e84c2dedaee2f67eae5d750794cad
+  Size: 3.39 MB
+
+File: C:\Users\Raviraj\Downloads\SteamSetup.exe
+  Hash: 7d3654531c32d941b8cae81c4137fc542172bfa9635f169cb392f245a0a12bcb
+  Size: 2.27 MB
+
+File: C:\Users\Raviraj\Downloads\syllabus deld.pdf
+  Hash: fbd82603092e3ddd9459d19c8195b461e201e6fa4b637608d253e0c5b8dbe45f
+  Size: 1000.37 KB
+
+File: C:\Users\Raviraj\Downloads\Syllabus+for+100+Days+of+Python.pdf
+  Hash: 4aff53ff9eb18d4612930558b916ee149d0a782c3cd9228a1bd4a80ce834c116
+  Size: 162.86 KB
+
+File: C:\Users\Raviraj\Downloads\Task 3 Software Development Proposal Template.docx
+  Hash: 7255ca8d089f53ff5cfce99db27dfdd679610a9c1588352781553b0cce47ccba
+  Size: 5.07 MB
+
+File: C:\Users\Raviraj\Downloads\Task 3 Software Development Proposal Template.pdf
+  Hash: 283d1d01451e83b8774bd6e1b2aa37419e56f410dad92601e0632bfb9a0e2ae3
+  Size: 575.32 KB
+
+File: C:\Users\Raviraj\Downloads\The Librarian of Data Hard Disk Drivers Explained.mp4
+  Hash: 1dd0008a198ebc7091b678a7086fae841427d73e8840d1d0f7aabf5f8a944f77
+  Size: 26.20 MB
+
+File: C:\Users\Raviraj\Downloads\The Sixty Circle - Core Structure.pdf
+  Hash: 77e8462c60157b6272276ae500138c2e8cb085970a5d8bd96f8a06ea323c5561
+  Size: 357.49 KB
+
+File: C:\Users\Raviraj\Downloads\The-Smart-Dustbin final.pptx
+  Hash: 3addaa48fa1beb723eecbd34af790105bcf296c91b727800973a0976c2a62b4f
+  Size: 9.33 MB
+
+File: C:\Users\Raviraj\Downloads\The_Sixty_Circle_Member_Hiring_Application.pdf
+  Hash: df37b6e45ccb57b699baff64908261266a3c1007e512fca3224900f8a3e928be
+  Size: 3.08 KB
+
+File: C:\Users\Raviraj\Downloads\thonny-4.1.7.exe
+  Hash: cfb7ff4c17a07b2801ff72dab23c8528f1f963e9ab37e6f31e3bec92aba98c35
+  Size: 22.39 MB
+
+File: C:\Users\Raviraj\Downloads\Trae-Setup-x64 (1).exe
+  Hash: b954e0e8523b5ec287d325014294b86faec7f3b1259044fef88ebfc2d72142f7
+  Size: 175.44 MB
+
+File: C:\Users\Raviraj\Downloads\Trae-Setup-x64.exe
+  Hash: f68bb9c195dbb6f02bc0b6b279035bb889d596cdea904f44cadc02dceab256ad
+  Size: 158.55 MB
+
+File: C:\Users\Raviraj\Downloads\Treasure+Island+Flowchart+(pdf).pdf
+  Hash: e7b8030f3cadb9ab3f5a1c0e4f125a66bbb9d14863da45a457caa549e80cd5c4
+  Size: 30.41 KB
+
+File: C:\Users\Raviraj\Downloads\Tutor Resume A4 Document in Friendly Corporate Style.pdf
+  Hash: ff0b543c40622c993ffe54d4784797534022b1b73f614fddeb03af94eddd7d4c
+  Size: 114.50 KB
+
+File: C:\Users\Raviraj\Downloads\uhv Question Bank.docx
+  Hash: f4ee8ef02e441823987e139a3655e6370cebf6abe99bcf8d2f841774b7bdda04
+  Size: 14.75 KB
+
+File: C:\Users\Raviraj\Downloads\UHV unit 2.pptx
+  Hash: 583260b6685b1338744390a19a885b057e0cb634264c20aaca57ecd5b1b1952b
+  Size: 3.18 MB
+
+File: C:\Users\Raviraj\Downloads\uhv.pptx
+  Hash: 434bd81e46e35e9abf1a628e398082eea0dfe051e9b95849a1b468f7f9e50e4a
+  Size: 2.51 MB
+
+File: C:\Users\Raviraj\Downloads\uhv1.pptx
+  Hash: 7837c8780f9fc560e9ca43bf658beb7cc8be05ba1ade292b5cb5b9976b14189b
+  Size: 9.90 MB
+
+File: C:\Users\Raviraj\Downloads\uiforme.html
+  Hash: e07896a84b4becc348529ad8db6dec4b25e68ff6131fd441326bde3c206d7e09
+  Size: 13.25 KB
+
+File: C:\Users\Raviraj\Downloads\Unit 2 BEE 24 pattern.pdf
+  Hash: e3d5864ec7cd2870af509d1b94cae9bb86168557bff74b2583071947f92754ba
+  Size: 67.82 MB
+
+File: C:\Users\Raviraj\Downloads\unit 2 question bank updated (1).pdf
+  Hash: d84ec153111f3ce96471d532d128140c648927f6042fec8398f864507668ff15
+  Size: 686.38 KB
+
+File: C:\Users\Raviraj\Downloads\unit 2 question bank updated.pdf
+  Hash: d84ec153111f3ce96471d532d128140c648927f6042fec8398f864507668ff15
+  Size: 686.38 KB
+
+File: C:\Users\Raviraj\Downloads\Unit 3 PPT-1.pdf
+  Hash: fdf5eccbd1b3940d90a1b3812bb02ca3eae10dafe3d61bb6739e1ca1352930fa
+  Size: 2.30 MB
+
+File: C:\Users\Raviraj\Downloads\Unit 5 handwiiten notes.pdf
+  Hash: a97ea66b57405e021dbd250efd136124b6636787239d41b6c6297ba29b3b1e97
+  Size: 20.82 MB
+
+File: C:\Users\Raviraj\Downloads\Unit 5.pdf
+  Hash: 353fb769827f7a8e27c199fc5a6c5f1ccc82b5f2cd01045f425817f8f2855ea3
+  Size: 1.23 MB
+
+File: C:\Users\Raviraj\Downloads\Unit 5.pptm
+  Hash: 1032ae7b3c8b8e4fc32d1f16592e78bc699360aed01aa7ed267be063073be313
+  Size: 4.16 MB
+
+File: C:\Users\Raviraj\Downloads\unit IV Workbook.pdf
+  Hash: 4ff778ad183d52d269b97f6c856c35263e975f8edb7c5ad717775d397b3d1ba0
+  Size: 619.36 KB
+
+File: C:\Users\Raviraj\Downloads\UNIT-II (2).pdf
+  Hash: da16daca14c786b0618ea73d9b5ce3b544d47f1a3ad340d60152f117d7cf2358
+  Size: 6.44 MB
+
+File: C:\Users\Raviraj\Downloads\Untitled design.mp4
+  Hash: eeb958d352c7f5f375825dd5f8554e1848d387f9cac016264404a366c6cd6ae8
+  Size: 1.52 MB
+
+File: C:\Users\Raviraj\Downloads\Untitled design.pdf
+  Hash: 11d5d153d2229b9d51d6289c7c99aab304e59a57a51bc0467fa398a5d6d81aa3
+  Size: 5.60 MB
+
+File: C:\Users\Raviraj\Downloads\Untitled video - Made with Clipchamp.mp4
+  Hash: 9e0829f27d1f553f1f82f4db78c0f755d47da733db0094b1f9487f446280d2d5
+  Size: 6.91 MB
+
+File: C:\Users\Raviraj\Downloads\VC_redist.x64.exe
+  Hash: 5d9999036f2b3a930f83b7fe3e2186b12e79ae7c007d538f52e3582e986a37c3
+  Size: 24.16 MB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main.zip
+  Hash: 0c03404a80a50dba3d572caceb9a5b35067f462d70231f3ec0a033e7baec8e5f
+  Size: 190.72 KB
+
+File: C:\Users\Raviraj\Downloads\video_1759641059284.mp4
+  Hash: 4e4934597967851dd84b168c1f7fe75adc8edb174cf5e51831ee50038796bb9c
+  Size: 3.26 MB
+
+File: C:\Users\Raviraj\Downloads\Video_Generation_and_Feedback.mp4
+  Hash: 55afac9c6c30c0fcb40e8d6ccbe7655e45aa1484409dde500138691d72a51ec5
+  Size: 1.94 MB
+
+File: C:\Users\Raviraj\Downloads\vinit.pdf
+  Hash: c2244de7827e2309063cb0760197dd39ee02ffe8998e39a8720ad3a4e0f1abed
+  Size: 43.23 KB
+
+File: C:\Users\Raviraj\Downloads\vinitp.pdf
+  Hash: d783e119e58bccab35f85a463db280322775f3d263f984a5710776d0363e85f6
+  Size: 159.05 KB
+
+File: C:\Users\Raviraj\Downloads\VSCodeUserSetup-x64-1.95.1.exe
+  Hash: 8ea6fc9b72b2a3f0e67b35af71fba5d2218acbcc78fa8451796b69567b04cfba
+  Size: 98.57 MB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Audio 2025-05-01 at 1.47.58 PM.mpeg
+  Hash: 5bf1504800e801e6490581c824a2b3850dc607d1eb5340c5a95774af3bba6a52
+  Size: 222.04 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Audio 2025-10-10 at 4.20.25 PM.mpeg
+  Hash: 6098ca2b69b28d9cee661de916257a4ac1c8e8ea0d48a9f40b2c878263622d93
+  Size: 1.95 MB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Audio 2025-10-10 at 4.52.58 PM.aac
+  Hash: 0e561253dc868d616c9edac15bbe7713c6d3ff99e294537483a35eb71c7bd75d
+  Size: 2.09 MB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2024-11-30 at 11.06.04 PM (1).jpeg
+  Hash: c9520c9aaf0801fd008f4e42a1784dc18293ab435e49805863c7164a6260ca99
+  Size: 134.96 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2024-11-30 at 11.06.04 PM (2).jpeg
+  Hash: 136f4cc8a1d619f43f86e48f6832b743ba30e21f9b0402acbac13f98caf4c348
+  Size: 132.39 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2024-11-30 at 11.06.04 PM.jpeg
+  Hash: a087e26b5316b9b9d5e0fe82df6656b2b772aa59c8a950fbf6a30177ed8b7f39
+  Size: 128.78 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2024-11-30 at 11.06.05 PM (1).jpeg
+  Hash: 65591bec394f68407f6ddb4a70357696a3f438ce7d575ac1d00fd5aba779678d
+  Size: 134.32 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2024-11-30 at 11.06.05 PM (2).jpeg
+  Hash: c228901c3a39ccffa310486922825567730c2e5b69bc2855899e93eb9b8069f4
+  Size: 147.31 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2024-11-30 at 11.06.05 PM.jpeg
+  Hash: 65e3209a6d0bee2b17359e23d9d6d48b782c7d11bf38ff939afa7bce11953002
+  Size: 128.02 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2024-11-30 at 11.06.06 PM (1).jpeg
+  Hash: c8c869736f14aacb55be5b1e41bd49d718fa40c0531ced6d9c3721e7bb11c6e7
+  Size: 123.04 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2024-11-30 at 11.06.06 PM.jpeg
+  Hash: 85eee86c116fdbdf162c4cf98501fcdea6813acaaa1a2bb60f8b4f6294988260
+  Size: 134.98 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2024-12-01 at 8.26.00 PM (1).jpeg
+  Hash: 407f68647de72e66ebc399ef8a09d2b7bd17ed4fb39fc25037a22ead6518b907
+  Size: 80.70 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2024-12-01 at 8.26.00 PM (2).jpeg
+  Hash: 96ed12ae89cf75649cc8e731cc069152b73ccfa895922d873b9cae4a26e65254
+  Size: 62.40 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2024-12-01 at 8.26.00 PM (3).jpeg
+  Hash: 2ee693f2725a906d6675bb5b6891852575e892f10e846ea5640a7787a4cadafe
+  Size: 63.53 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2024-12-01 at 8.26.00 PM (4).jpeg
+  Hash: e3b17081e91829a6e46e7b6ac4bd058be4a3f6df83da353de24a6d50930d3449
+  Size: 52.91 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2024-12-01 at 8.26.00 PM (5).jpeg
+  Hash: fe161d27c341bbf2054a92d2857f5d519efcd5ab83a0e02ee2288a56833a6dca
+  Size: 83.34 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2024-12-01 at 8.26.00 PM.jpeg
+  Hash: 3fc7c7fb316d3eae410f6440d5640f3202deb810bdcea42b70260911d6802d9d
+  Size: 76.95 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2024-12-01 at 8.26.01 PM.jpeg
+  Hash: c150fc979cee9f854733b89f3043e7a07fa5981dcaf003a7e55515837fd239b8
+  Size: 88.73 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2024-12-16 at 4.17.23 PM.jpeg
+  Hash: 6555cf3c4f2c6c6b2a9ef11d11a6ce54a018197b16bf75c583253b997b26f051
+  Size: 72.00 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2024-12-16 at 4.17.25 PM.jpeg
+  Hash: 1149fa7da70310a20e148ea8dcea5b5416cead50ae16c6cb31d158a09db4ba74
+  Size: 76.75 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2024-12-16 at 4.17.26 PM.jpeg
+  Hash: 0b1aa30a28163ed32fec496773f1abc1847a9e6ecdcacc121f63a915c031f437
+  Size: 60.27 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2024-12-16 at 4.17.27 PM (1).jpeg
+  Hash: aec7a52ebe938ed254ad5368d8dd4d5370e50796a12f0b9e8ae9a561dfa3a019
+  Size: 63.40 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2024-12-16 at 4.17.27 PM (2).jpeg
+  Hash: 8cc7798f777e845155320860566e83368c2004d66b4f6f03732929965430e898
+  Size: 67.59 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2024-12-16 at 4.17.27 PM.jpeg
+  Hash: fb234daac0b288aecb2e43640406575c0a8dc4fa43ece6997bec4beccf7c8052
+  Size: 67.12 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2024-12-16 at 4.17.28 PM (1).jpeg
+  Hash: a6696dce197b04ad926435cce56a8b3211d6125f292c8d69c4464877c6eec638
+  Size: 44.69 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2024-12-16 at 4.17.28 PM (2).jpeg
+  Hash: 34a4df7ed5c0e1bc3ac7ff46e397ba272267bc887fad8cb59b0468bc5c93d521
+  Size: 54.21 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2024-12-16 at 4.17.28 PM (3).jpeg
+  Hash: 1a045a39b2adbb7f951d7976ca7bc3fa35c6f8691983e7f92b2fff4cf2be95fc
+  Size: 64.22 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2024-12-16 at 4.17.28 PM.jpeg
+  Hash: 865f42436e3f8c5062810f53e4c7d39584543d7a629a01760848a629e3f2a55c
+  Size: 61.26 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2024-12-16 at 4.17.29 PM (2).jpeg
+  Hash: b31908a6c022012e85deaf2608f4f81bef539bac52443878a34ed7596f03f23d
+  Size: 52.70 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2024-12-16 at 4.17.29 PM.jpeg
+  Hash: a4ac8acfed1d8cf2af320ea226c2384706502467fb954b869daa1af0935cf88f
+  Size: 63.02 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-04-11 at 6.30.10 PM.jpeg
+  Hash: 1e4a983a3ed580868eaf052d799c2cde2c7df9d3ffe502d8117a9d9d18943cfd
+  Size: 11.36 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-04-11 at 6.30.11 PM.jpeg
+  Hash: f2b45e4769cb18d8d28156f4dfee1d1e1c171077ca05859c4f9fc3b704c0f960
+  Size: 14.85 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-04-17 at 8.37.05 PM.jpeg
+  Hash: 5b17a92e64d307661d2f57fa7bbdd21c56fa92a0e4f7a30d2340843e84346656
+  Size: 241.84 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-05-01 at 1.17.28 PM.jpeg
+  Hash: 9b4d7f6e3dc5893bc9aa286742766c484364857ab780b40fe29f08e532e47c2c
+  Size: 231.89 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-05-01 at 1.33.38 PM.jpeg
+  Hash: 468baece5fcb555deaaded39f75087d862d6e8710c386a48b580da5139e2b7c1
+  Size: 152.63 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-05-01 at 10.53.17 PM.jpeg
+  Hash: efee521bb615bb1cf2feb7e31dc367eadd7ed51be0b5d67227a07db1ec4fd9a5
+  Size: 92.48 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-06-19 at 9.53.51 AM.jpeg
+  Hash: 32f4895277261e0c13f08cadf9a99d680118da295956e1f9bde591705aed5eab
+  Size: 95.28 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-06-20 at 11.27.40 PM.jpeg
+  Hash: cee0da6ae58a17bcfc5146d984ec7b782d32987e0bd0b96d9d81236d38676100
+  Size: 90.49 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-06-20 at 11.32.47 PM.jpeg
+  Hash: 71bb689847e12c8b3be6b94013667a2694158d63057a7e435cbb01cdb6875987
+  Size: 117.45 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-06-22 at 12.26.12 PM.jpeg
+  Hash: 6d65fa55c0af384766a688b4f8c6635f2fae10c4a941270cca409ff093c1ba45
+  Size: 149.06 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-06-22 at 12.26.12 PM.pdf
+  Hash: 0dab973de7ded99a1322fafe6a8bbf94465b0f8e189669a3229da44f45e6c01a
+  Size: 150.02 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-06-22 at 12.26.26 PM.jpeg
+  Hash: 25f9c8decae3bf9baa3c6cb8decc18a8a59c5dd90138aee65d8b47752583a7bd
+  Size: 187.74 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-06-22 at 12.26.26 PM.pdf
+  Hash: bf706883fa67cee86cd9d00f2e2aeccea59dfb2916eab0462a26db8e491fadcc
+  Size: 188.69 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-08-11 at 6.20.20 PM.jpeg
+  Hash: cfbfb1ecdcf22a2735774f44e940608cce4a174dfde81056a5ea538a7e03e6db
+  Size: 159.79 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-09-03 at 10.12.42 PM.jpeg
+  Hash: cd6a423215c5a1a1e11f5dba0cf7d47da5aef4c79a04aca5c37f4074aa9f48b7
+  Size: 90.39 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-09-23 at 5.34.41 PM.jpeg
+  Hash: 6ea4c7a7ff2472bfe1de9fc5df838c6673533eca8944bc5346d70d2d09929239
+  Size: 150.13 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-09-23 at 5.35.11 PM.jpeg
+  Hash: 093ad51459e3aedb6e719bc6783a5e4160b6fde39a7dfaa5cccfd797eb6a1358
+  Size: 104.76 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-10-13 at 10.15.12 PM.jpeg
+  Hash: bb2cfc6e0896aa59136c77d7ea8d16fef31bcf3d9f4d98d3cad6060dd46bc81a
+  Size: 111.58 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-10-13 at 11.07.26 PM.jpeg
+  Hash: 199c9cd22f167894c54911bcfcaca4d8919428e92badca82512fff61ef6c5f47
+  Size: 144.86 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-10-13 at 11.29.21 PM.jpeg
+  Hash: 0f0a09bf05e3806886c25467eddb7ff6b868d38cf96a2136c787e0541ca53bc9
+  Size: 21.14 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-10-13 at 11.29.24 PM.jpeg
+  Hash: 4396ef094464cf9fff8487052c106596a8d5573020509731577b0e6ff32af0b4
+  Size: 13.24 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-10-13 at 11.29.26 PM.jpeg
+  Hash: 07f521375c8064623319aac15a63ba1ed52c887c7d39a182010ff4c4fb570053
+  Size: 71.31 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-10-13 at 11.29.28 PM.jpeg
+  Hash: c2d8f1dc273716fbae078006b839a365cbcef60e5fccf42ef8f9fc0f0ad65fbe
+  Size: 27.31 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-10-13 at 7.41.19 PM.jpeg
+  Hash: 218241a6f49d800df49fb1b59ea9356d37ac8ded633e5b1bf553f00c0cab822b
+  Size: 74.42 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-10-13 at 7.41.21 PM.jpeg
+  Hash: 0142be72952398ec4ff156a2f8cb5b5c74d68efd653c79699b4793fb7de05839
+  Size: 60.74 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-10-13 at 7.41.23 PM.jpeg
+  Hash: 292072aef0b87650babfe08deaf0aa8f60ec4a00846a3a72a0dc70f83638e381
+  Size: 53.37 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-10-13 at 7.41.25 PM.jpeg
+  Hash: 50df7abeb3aba96a63edf4ead13d73ba7c841c52623382ce634220807f9f193e
+  Size: 18.23 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-10-13 at 7.41.28 PM.jpeg
+  Hash: f092aba042aa4d440843b629e2eb0d2c06205ca6675f72924c864fed9c10a7b7
+  Size: 22.17 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-10-13 at 7.41.30 PM.jpeg
+  Hash: d21770abd94559c73fd779fd8e6bca2e15ca325847472658cc3c95ce635856cc
+  Size: 25.05 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-10-13 at 7.41.32 PM.jpeg
+  Hash: db97d8c1bbffe542cdb916bfa4cf9a96db89cf08287fc59f245476b4f682743d
+  Size: 32.01 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-10-13 at 7.41.34 PM.jpeg
+  Hash: 3e1002c2cce8e51df334cf70f5fc0f158ab383d57d6826732326b65fc86e4056
+  Size: 48.52 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-10-13 at 7.41.37 PM.jpeg
+  Hash: 474aa0ab0ba12872e29898ea1152946dc65a29550ff72df05530d470ec907776
+  Size: 20.94 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-10-13 at 7.41.40 PM.jpeg
+  Hash: 1ccb64bf8dbabe09f714f31f9765f2d6543602aee44308ed7511a73cd8e1abc5
+  Size: 49.73 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-10-13 at 8.50.01 PM.jpeg
+  Hash: 6f213a977062aa828ba0a03cdd6a8c1e3b528e5d7bd51cead7197aae5f9faa12
+  Size: 94.58 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-10-13 at 8.50.02 PM (1).jpeg
+  Hash: f10bb59aa98f0f2024fa60c9d6018b8d9b06b95aba314a7307f059388b8268b2
+  Size: 66.43 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-10-13 at 8.50.02 PM (2).jpeg
+  Hash: 5e586c302c0c5a1a0e6ac400c326af0976b5fc81791ab3d95aee0694c5d21396
+  Size: 152.37 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-10-13 at 8.50.02 PM.jpeg
+  Hash: 4780f4ba91815e2df3c404953b5bd6eaa1d5139e41f12dba72c160aee2adf285
+  Size: 92.51 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-10-13 at 8.50.03 PM (1).jpeg
+  Hash: f76482255297a4271ca50f783dd6169bcd9d16550e85e0e7603e22cc237d68f9
+  Size: 75.80 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-10-13 at 8.50.03 PM.jpeg
+  Hash: b1eda2ad8e10598a20da75f4f0346ad3aae3d50849a6b43f274a20de9cf200f3
+  Size: 46.85 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-10-17 at 11.34.40 PM.jpeg
+  Hash: 60eb131043423e95122c75b2c7addb8d074847f2d960420aa1c44ff220a249eb
+  Size: 35.44 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-10-18 at 3.55.43 PM.jpeg
+  Hash: 003bc3d1852b6eed1b3d980e575022291bfbd9f38928eefcb1ea0d5de8b99014
+  Size: 206.28 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Image 2025-11-06 at 4.31.19 PM.jpeg
+  Hash: 66314d235234aca16ab72f314800ba2e8ffc17e5119f79c6e33a0b1d08234dd4
+  Size: 101.06 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Installer.exe
+  Hash: fde891c908a584e670daf10a7c2306f2e6a662d89149d4b3bb7289a88f1a435c
+  Size: 1.05 MB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Ptt 2025-10-03 at 2.40.31 PM.ogg
+  Hash: 1cff0f531044e04923e7b855220de339d55e8271beea3e0220d5ece816782758
+  Size: 25.09 KB
+
+File: C:\Users\Raviraj\Downloads\WhatsApp Unknown 2025-06-03 at 5.02.53 PM.zip
+  Hash: 17b0a2c01692707711b0a2b8b7212bd7973d6f0e0ed350e422811f42664c6b27
+  Size: 1002.68 KB
+
+File: C:\Users\Raviraj\Downloads\WindsurfUserSetup-x64-1.11.3.exe
+  Hash: 07f6688186fe75d85ebe3c2d9d68dc600209931d2c24e9221bf9386a02739089
+  Size: 136.69 MB
+
+File: C:\Users\Raviraj\Downloads\yp1a.pdf
+  Hash: dd0c5615f0c53ecb54f00f447fe42adfce21e2fede489193d8b3005c194b385f
+  Size: 414.19 KB
+
+File: C:\Users\Raviraj\Downloads\yp1b.pdf
+  Hash: cac15930ea462295976dcf1a5ea7a087467dbd4787916e19f7592fbfe2ffac0e
+  Size: 407.57 KB
+
+File: C:\Users\Raviraj\Downloads\yp2.pdf
+  Hash: 22949cb65c56d101e21ef9a4a09126d68153c6b377961e79b113d9a6958ea5c3
+  Size: 407.70 KB
+
+File: C:\Users\Raviraj\Downloads\yp4.pdf
+  Hash: 7367bacca69462362e2a98ee7546407dba3e55e52a2b1de82515e173135a8295
+  Size: 413.44 KB
+
+File: C:\Users\Raviraj\Downloads\yp5.pdf
+  Hash: d3a3deaf26e7e9da8bf634298b03df3aad3115475ee3368c94ce440a0c06a7cb
+  Size: 127.48 KB
+
+File: C:\Users\Raviraj\Downloads\_what is a  device driver __ use this text in image image must more attractive and question cleary seen in image (1).jpg
+  Hash: 87630d41c2389767aefcf245377415cd1700588ae774e46a7186b2cd3053983d
+  Size: 311.20 KB
+
+File: C:\Users\Raviraj\Downloads\_what is a  device driver __ use this text in image image must more attractive and question cleary seen in image.jpg
+  Hash: 6ce64904b5eedc852e23bc7d2b7c196e89448e6b83fa6f2fe02ed01ed3d86799
+  Size: 344.86 KB
+
+File: C:\Users\Raviraj\Downloads\~$ 2 (Group A).docx
+  Hash: fc127f6fb7794505aa8f2bb6d76266863e6fecb49785d7247e530a8f6e278c12
+  Size: 162.00 B
+
+File: C:\Users\Raviraj\Downloads\~$atical 2 !.docx
+  Hash: 9cfa5882db6746ee2a105007e52d956754812662cdbde987c8f1d55b33b20d5a
+  Size: 162.00 B
+
+File: C:\Users\Raviraj\Downloads\~$p5.docx
+  Hash: 73228bf5582a265a243cdf1a18939a757c13d06603b83e876299bb753a055150
+  Size: 162.00 B
+
+File: C:\Users\Raviraj\Downloads\~$port Writing_os.docx
+  Hash: 53f4528945234bc227e7bff16338b5de2841a2ad7d57a3ce0efb02644eb545a2
+  Size: 162.00 B
+
+File: C:\Users\Raviraj\Downloads\~$se_study_report.docx
+  Hash: 241aa76211a47db84bbeb41d8280893ac53ad2f1ec3161e63d58529127ff25df
+  Size: 162.00 B
+
+File: C:\Users\Raviraj\Downloads\~$_japan.docx
+  Hash: 01036bd70711dcbebe197775c7803d42ad5de7cbe0e375960c3630c60b19584d
+  Size: 162.00 B
+
+File: C:\Users\Raviraj\Downloads\~WRL1273.tmp
+  Hash: b8c03db613ace1b8b5d8f1c51308c29f70c6c58f9cb5cdd5545b1975ee44733f
+  Size: 40.91 KB
+
+File: C:\Users\Raviraj\Downloads\आम्ही इंग्रजी प्रवीण नवोपक्रम 2024-25.docx
+  Hash: 8e4322b33671df8e3af1956efb2deb7ae62abba51adea461328aaada29c985b3
+  Size: 608.17 KB
+
+File: C:\Users\Raviraj\Downloads\आम्ही इंग्रजी प्रवीण नवोपक्रम 2024-25.pdf
+  Hash: 7ccc954161908e0448a73d396d04665d57a2687278725d6b5a30da0d870fa4ba
+  Size: 1.57 MB
+
+File: C:\Users\Raviraj\Downloads\करुया व्याकरणाशी मैत्री नवोपक्रम.docx
+  Hash: 5f712913c2d0cd22bea4bfc30842912c7279d67e58e5ae64e3b38006801a9723
+  Size: 10.79 MB
+
+File: C:\Users\Raviraj\Downloads\करुया व्याकरणाशी मैत्री नवोपक्रम.pdf
+  Hash: fe16b38125ad9f74c90bca0b35868ff3ab9c30efe0f668b22085ed161636a846
+  Size: 2.88 MB
+
+File: C:\Users\Raviraj\Downloads\धन्यवाद !!!.mp4
+  Hash: 605806664918b829ce07a84f087e021bfbe0cc315d0bcb514f3ed1f15607b2c8
+  Size: 1.11 MB
+
+File: C:\Users\Raviraj\Downloads\नवभारत साक्षरता कार्यक्रम2.docx
+  Hash: ba4cde7022c0987fb4bb917d8a572a49d2a89b37d2586cf0564128015897268b
+  Size: 13.79 KB
+
+File: C:\Users\Raviraj\Downloads\विनित गुरव शेत.pdf
+  Hash: 65ea2baf2c955a0a70c5b4cbcaf5b562553f880dda96e4b1a8b3f320478319d4
+  Size: 1.01 MB
+
+File: C:\Users\Raviraj\Downloads\हसतखेळत_परिसर_ओळख_नवोपक्रम_सौ_करुणा_विजय_गुरव.pdf
+  Hash: e97d8b4e66a86abe5d6bbb5cbe625e873394d9c64d9acc541a6a8635981393e0
+  Size: 6.88 MB
+
+File: C:\Users\Raviraj\Downloads\archive\All_Movies1.csv
+  Hash: 04cede6498ab1d885f20f47d93c831b79aa05e3cff6d1ea9386a8627ca8cd6fc
+  Size: 1.68 MB
+
+File: C:\Users\Raviraj\Downloads\archive (1)\indexData.csv
+  Hash: 19496a6f7e10a1fd05277c62f9a71dfa946d49a5eeb412d6891fb59d8a38bd03
+  Size: 8.61 MB
+
+File: C:\Users\Raviraj\Downloads\archive (1)\indexInfo.csv
+  Hash: 2e227ae4ae82e6225cf619c5224c7ed3cacc96c8aee278ee09d71ac007d2abfa
+  Size: 623.00 B
+
+File: C:\Users\Raviraj\Downloads\archive (1)\indexProcessed.csv
+  Hash: 7195bcd49fe44d554d8b11e653f689b6be7d319c9d51c4955cf01efd5368edbf
+  Size: 9.54 MB
+
+File: C:\Users\Raviraj\Downloads\DSA_TopicWise_Notes\DSA_TopicWise_Notes\1. Chapter-0 (Basics)\ds0.pdf
+  Hash: 3413b0421ddee4e1b3f09f6c6159d67e6c7f3537f01e999a77a4b4dc26627bf1
+  Size: 994.11 KB
+
+File: C:\Users\Raviraj\Downloads\DSA_TopicWise_Notes\DSA_TopicWise_Notes\2. Time Complexity & Big O Notation\ds1.pdf
+  Hash: c023cd436804b194fe042812f15d2603da77b61a6c8af362034c3ed92b299852
+  Size: 1.78 MB
+
+File: C:\Users\Raviraj\Downloads\DSA_TopicWise_Notes\DSA_TopicWise_Notes\3-Asymptotic_Notations\Asymptotic_Notations.pdf
+  Hash: e1cd21eee150f6458f08df5173c65461c800f52304883172d5bbf1d1b4fe93d1
+  Size: 1.52 MB
+
+File: C:\Users\Raviraj\Downloads\DSA_TopicWise_Notes\DSA_TopicWise_Notes\4-Best_Worst_Average\Best_Worst_Average.pdf
+  Hash: 7a5bc91acd31ab71118297a833c44af1ae8c3560af23f32498e535753502eb2a
+  Size: 1.59 MB
+
+File: C:\Users\Raviraj\Downloads\DSA_TopicWise_Notes\DSA_TopicWise_Notes\5-ADTs\ADTs.one
+  Hash: a22076e0d51c9100de80e24c63c5ff58dbea0c2395dfe82a233a83c7fa584477
+  Size: 2.63 MB
+
+File: C:\Users\Raviraj\Downloads\DSA_TopicWise_Notes\DSA_TopicWise_Notes\5-ADTs\ADTs.pdf
+  Hash: 6321ca8e63d01f543a690a29b2ab6e0fcbc1c17518a4ea947a31f1743897a7ef
+  Size: 736.18 KB
+
+File: C:\Users\Raviraj\Downloads\DSA_TopicWise_Notes\DSA_TopicWise_Notes\5-ADTs\Algorithms.one
+  Hash: 50fc8b146c4e553dbd2e85a2136b7611c5b704c2f00572399faf76987b6caf5a
+  Size: 1.64 MB
+
+File: C:\Users\Raviraj\Downloads\DSA_TopicWise_Notes\DSA_TopicWise_Notes\5-ADTs\Open Notebook.onetoc2
+  Hash: 8620f43593a6d07f62e8abb10533eb7f77470789db511cb04cbd4f14a273f77c
+  Size: 5.12 KB
+
+File: C:\Users\Raviraj\Downloads\DSA_TopicWise_Notes\DSA_TopicWise_Notes\6-ArrayOperations\Array_Operations.pdf
+  Hash: e73562b5e414f4f000c554f7ceb2570396c76f1a762e7d61634edcc069e8b616
+  Size: 856.54 KB
+
+File: C:\Users\Raviraj\Downloads\DSA_TopicWise_Notes\DSA_TopicWise_Notes\7-LinearVsBinary\LinearVsBinary.pdf
+  Hash: 3ba95cf8647c40ab2d1fa46013af3edc1476b9fa7da61c8f2c5eb9fa93dd089c
+  Size: 737.48 KB
+
+File: C:\Users\Raviraj\Downloads\DSA_TopicWise_Notes\DSA_TopicWise_Notes\8-Linked Lists\1-LinkedLists.pdf
+  Hash: 24bb3444328b8d44ad7cd08086484307a46febcbe9548a0e2374500468c51263
+  Size: 563.94 KB
+
+File: C:\Users\Raviraj\Downloads\DSA_TopicWise_Notes\DSA_TopicWise_Notes\8-Linked Lists\2-Linked_List_Deletion.pdf
+  Hash: 5d6fe49fcb8e9d53d32328780e62f1ef9292a84078d0027154acc9f4450eab9e
+  Size: 773.91 KB
+
+File: C:\Users\Raviraj\Downloads\DSA_TopicWise_Notes\DSA_TopicWise_Notes\8-Linked Lists\3-Circular_Linked_Lists.pdf
+  Hash: 4cad2aad22f276b63aea297f8184cc951f62079efe7da71b4ff6009c73617a3e
+  Size: 354.42 KB
+
+File: C:\Users\Raviraj\Downloads\DSA_TopicWise_Notes\DSA_TopicWise_Notes\8-Linked Lists\4-DoublyLinkedLists.pdf
+  Hash: 702e8f909d048a79bedff10ff610b486cccaf526c7e9070e6a31ebd36cffaed3
+  Size: 417.99 KB
+
+File: C:\Users\Raviraj\Downloads\DSA_TopicWise_Notes\DSA_TopicWise_Notes\9-Stack\Introduction_To_Stack.pdf
+  Hash: 8c5a0631101303f6b6909c6bd38db4549ecd8fd07ac603f39ecfdbb3096b7c0a
+  Size: 711.18 KB
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\LICENSE
+  Hash: 8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903
+  Size: 34.32 KB
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\README.txt
+  Hash: 97d636f07a4f45e9fd31b731018120a603d2c5f40bc27ebbc7c49d83be447b27
+  Size: 39.57 KB
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\bin\ffmpeg.exe
+  Hash: b90225987bdd042cca09a1efb5e34e9848f2d1dbf5fbcd388753a44145522997
+  Size: 83.38 MB
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\bin\ffplay.exe
+  Hash: 091ff4cdca064c4592726ecd955277b7724424f88e1aa24bc7bda11302e08536
+  Size: 83.20 MB
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\bin\ffprobe.exe
+  Hash: 05e8fa639450f8191635192871ae37a3ec3e4638fa12f3b7d49c6522ba16a8ed
+  Size: 83.25 MB
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\doc\bootstrap.min.css
+  Hash: 3cedecf2b8064b4a56ba47bda04544e1b21d71c83a12e7b5709e7c7976ead70e
+  Size: 106.92 KB
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\doc\community.html
+  Hash: baa76657c4641b16b0d1222c7afcdb8d0f6c6dc89c198ea53d35a7033acdb774
+  Size: 13.20 KB
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\doc\default.css
+  Hash: 504c4a0980e6ec809da02ce16b73151622a2fdfb4409098c7ce96c1cac9b3735
+  Size: 2.44 KB
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\doc\developer.html
+  Hash: 1405eec95985985ed1bcb598e94ffa835b8788acb0d62aa481809779ffbc5090
+  Size: 58.89 KB
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\doc\faq.html
+  Hash: 6a9b8c2e0018af2a94b8ae8bc7f722f404ff2c81a51e44e7c823f34e14f90fba
+  Size: 63.53 KB
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\doc\fate.html
+  Hash: 2b883dadbe89dc93ecdbad5a3facdcfe248a9acaee467acf788febc8be699b68
+  Size: 17.36 KB
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\doc\ffmpeg-all.html
+  Hash: 0398fd883eabe3158e68c132cf0225a306b2b0b65f49f8810c8e417cb7dc2764
+  Size: 2.80 MB
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\doc\ffmpeg-bitstream-filters.html
+  Hash: aa6f366fcd71d01ccb19d3fe0f0d28d9fe3dd65d83cfd2c2dd342912f94d2ffe
+  Size: 55.02 KB
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\doc\ffmpeg-codecs.html
+  Hash: 4326fcd8de1840a204d0fbb571bae47aaf1997e08a4ba103a6865da400ff7cf1
+  Size: 324.16 KB
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\doc\ffmpeg-devices.html
+  Hash: 77559cd37c1b31a1a7fc4b662223ad7f331491f07a9b07ecbacc2b6bb4b59932
+  Size: 118.36 KB
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\doc\ffmpeg-filters.html
+  Hash: ca5fe45a221f4893e13d3c04a9f51b31bc05c5b8eb0334f4a0be10626b64dbc9
+  Size: 1.56 MB
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\doc\ffmpeg-formats.html
+  Hash: 496802711784cd131318c7f16ca03259db310fff482e4d0320506e966e3161ff
+  Size: 307.97 KB
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\doc\ffmpeg-protocols.html
+  Hash: 667ee03b71f17cb4fa8d42abba1f920e72c433c8506deb056f2de42d2c98b1c0
+  Size: 108.75 KB
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\doc\ffmpeg-resampler.html
+  Hash: 6fa5f04296f83e4b40e3d35d698d0eb6e7e12e649868c1f57d7e2cd22146a557
+  Size: 13.46 KB
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\doc\ffmpeg-scaler.html
+  Hash: 406bfa6dc1542f2c832e972e3e5d224a1bc854fc0a61efbe7c164777485f9223
+  Size: 8.69 KB
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\doc\ffmpeg-utils.html
+  Hash: eb6c7425469fc86ee67acda2fa10dc283661a5253d5c686b1ebcaea9654c48c6
+  Size: 54.23 KB
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\doc\ffmpeg.html
+  Hash: 2bc59dac5722e4bb50ec5701323d6d11ee6970d50faf34672289958537cb52e0
+  Size: 183.75 KB
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\doc\ffplay-all.html
+  Hash: 0e21790c47dfdc2611e391ca9060f9519a5596ab5842e5f3af56204756a1c998
+  Size: 2.18 MB
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\doc\ffplay.html
+  Hash: 30b2b596c5e605507e2e495ca666599e6aa9f614021d10d4de6ac3cd32941c0f
+  Size: 40.21 KB
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\doc\ffprobe-all.html
+  Hash: a06bc2dd99b7425471052b1496bae4b9cbedcfea73d987e9d65b95942e20d615
+  Size: 2.20 MB
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\doc\ffprobe.html
+  Hash: 7b81587a9f790eded584124997f082e9034a61e999bc21e074cdde160e961ba5
+  Size: 55.51 KB
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\doc\general.html
+  Hash: 056553271c1252af5970742083c636bf71c36cac3f547afadbd6a054794a6d05
+  Size: 121.92 KB
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\doc\git-howto.html
+  Hash: 4aa2e872e8a95e6236befe8fcad4112295d5cd1b7bb016959f5b65cbf43142b9
+  Size: 27.15 KB
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\doc\libavcodec.html
+  Hash: 3718bf782296a41e88f899c0a0863f14eaa87228b90f8871e89df510f54ebda1
+  Size: 3.04 KB
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\doc\libavdevice.html
+  Hash: 324cc25352710bd462c9b5de897ea40afdea5562c5090db5780a255099b77b51
+  Size: 2.92 KB
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\doc\libavfilter.html
+  Hash: b8151d709ff11197ce8a63c71503b5689ae931f66ec6704df896eac7e5c61bb2
+  Size: 2.99 KB
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\doc\libavformat.html
+  Hash: d99fde71d9b6db47b56a96ae4b3023db0f5abb56b45f2d783e7626bca59c767a
+  Size: 3.02 KB
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\doc\libavutil.html
+  Hash: 4b0fce1ddc52ad541152d77617671364dcc98c4700cc99e979e22c8063c4e2ad
+  Size: 3.50 KB
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\doc\libswresample.html
+  Hash: acff79befb1bf7eca0e34d2afdd53090c956161ba1d4d642344b97564974310b
+  Size: 3.88 KB
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\doc\libswscale.html
+  Hash: 6a2ea3fdbcc7124628141e488ce63b2e6c188a73ce6b7a2d354414fb7ad537f2
+  Size: 3.50 KB
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\doc\mailing-list-faq.html
+  Hash: 1c42fe687d3882589b4a6a41c1628cb7d04cc7ed3eb134f580c8c858c1d8cf95
+  Size: 30.51 KB
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\doc\nut.html
+  Hash: 95549012276a37ba31033f6f9330e2b95188a87d46ca0d727f67ecb1889d97ff
+  Size: 10.94 KB
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\doc\platform.html
+  Hash: beaefef882abc643ee3d7c1cdd43793a4069360e01008142efc903fbc533cbc0
+  Size: 20.66 KB
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\doc\style.min.css
+  Hash: ff0e6067f2e9f51fea166032508a4ed3e1a0cb9e9f7da4038a7b08467e10c1b7
+  Size: 6.14 KB
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\presets\libvpx-1080p.ffpreset
+  Hash: cf0dca9d029e0aa29c242e5a7ecfb202a55ae41c1acdf5e2e59bf281a0136251
+  Size: 227.00 B
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\presets\libvpx-1080p50_60.ffpreset
+  Hash: 4d32bed9032caf8bf4ef8e4bcac427f482c6191396ef6b11f075a264da3a8def
+  Size: 227.00 B
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\presets\libvpx-360p.ffpreset
+  Hash: c2ccd70a941c9b7003e364d7cc0296e8f3dea78cc3a87ccdcaae7c39a1a05b79
+  Size: 219.00 B
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\presets\libvpx-720p.ffpreset
+  Hash: 5bcac409c81ec0e11091801d5d1322b5ec6a9bb8617d7dda022acfea0d498d52
+  Size: 227.00 B
+
+File: C:\Users\Raviraj\Downloads\ffmpeg-7.1.1-essentials_build\ffmpeg-7.1.1-essentials_build\presets\libvpx-720p50_60.ffpreset
+  Hash: b08a5ae448cb3cccd23faa6f42c8dbf61ead1a8381fce65636aa01a4a142cb8e
+  Size: 227.00 B
+
+File: C:\Users\Raviraj\Downloads\oop-coffee-machine-start\coffee_maker.py
+  Hash: 70dcb58b52ed3e07cef335e5b5ee1b119465d2e2df8ba336a19bcc6ec07a7ebe
+  Size: 1.05 KB
+
+File: C:\Users\Raviraj\Downloads\oop-coffee-machine-start\main.py
+  Hash: 79c47e01d5185e74cf20d63de47edb02af57fa3d140315a4f84baf8e1f8cfdc1
+  Size: 679.00 B
+
+File: C:\Users\Raviraj\Downloads\oop-coffee-machine-start\menu.py
+  Hash: 2f0976029f9697f68284710876f4722a8e1918a9a43f405e3c872edfdc20ae00
+  Size: 1.11 KB
+
+File: C:\Users\Raviraj\Downloads\oop-coffee-machine-start\money_machine.py
+  Hash: 35119244ee138a94ee70b683fb9285702633e7856f76fd1b1b540cd531d04aef
+  Size: 1.17 KB
+
+File: C:\Users\Raviraj\Downloads\oop-coffee-machine-start\.idea\.gitignore
+  Hash: e2e37ed60c50d8e41c42aa9f3505642a5f1689e67fb6bc7fe8a06dab09a0fa96
+  Size: 50.00 B
+
+File: C:\Users\Raviraj\Downloads\oop-coffee-machine-start\.idea\misc.xml
+  Hash: 6f57a5f16a000f610ef9ec0729051892c96aa3553a2a294a0a8076a771f6fabb
+  Size: 284.00 B
+
+File: C:\Users\Raviraj\Downloads\oop-coffee-machine-start\.idea\modules.xml
+  Hash: c3de730c32ad427f9c6c21083b94225370d77f8dd8f1278e075689ac2816f74a
+  Size: 307.00 B
+
+File: C:\Users\Raviraj\Downloads\oop-coffee-machine-start\.idea\oop-coffee-machine-start.iml
+  Hash: d3a13bbeae4f0ed5c988d9e20aa31a7b5f71abb30876369fb5f6e274b2c94d25
+  Size: 486.00 B
+
+File: C:\Users\Raviraj\Downloads\oop-coffee-machine-start\.idea\workspace.xml
+  Hash: 86da6b1d45484dbb8b5fee2a5177336ce1a6add763e6beaeb0cb4079870778bc
+  Size: 1.85 KB
+
+File: C:\Users\Raviraj\Downloads\oop-coffee-machine-start\.idea\inspectionProfiles\profiles_settings.xml
+  Hash: 6172c5997eeb3cd19c9ca2b5b97d6e2983cdd1fa60b2460d7bbb74055edcaa46
+  Size: 174.00 B
+
+File: C:\Users\Raviraj\Downloads\oop-coffee-machine-start\__pycache__\coffee_maker.cpython-313.pyc
+  Hash: 57fb22483c8b80ebb09975719525a10bb7d7a4271a3b3dcb10cd37f8b238d4f2
+  Size: 2.07 KB
+
+File: C:\Users\Raviraj\Downloads\oop-coffee-machine-start\__pycache__\menu.cpython-313.pyc
+  Hash: b634e81114fd3c75ec430be582fa3085456e2088f6652b83a1d60d67f17bb258
+  Size: 1.99 KB
+
+File: C:\Users\Raviraj\Downloads\oop-coffee-machine-start\__pycache__\money_machine.cpython-313.pyc
+  Hash: 975b3780a33aa74f13d73bb755b0de68f79370c92b3dc4021eb19342effa024f
+  Size: 2.19 KB
+
+File: C:\Users\Raviraj\Downloads\quiz-game-start\data.py
+  Hash: 2de4aaccfa9d3833c5a2ff993df703d3fc82ed212b0bfb4dab3f154c6c2083c9
+  Size: 1.21 KB
+
+File: C:\Users\Raviraj\Downloads\quiz-game-start\main.py
+  Hash: a38ca58e49ff0a4a6028e27132c2679f243c1e1d303d080654b4189fcccafb7a
+  Size: 540.00 B
+
+File: C:\Users\Raviraj\Downloads\quiz-game-start\question_model.py
+  Hash: ab9dfcddfadbcbdbedb3eb88e6da2a6602098466005de910e25f54c3b04fed55
+  Size: 121.00 B
+
+File: C:\Users\Raviraj\Downloads\quiz-game-start\quiz_brain.py
+  Hash: d05eebb65c813f4cce16fefb877cf55f9dd8109daedce377e4fb8ec424e40ad2
+  Size: 986.00 B
+
+File: C:\Users\Raviraj\Downloads\quiz-game-start\.idea\modules.xml
+  Hash: 3074bbf4336a97b51e9cb80bcfeffd40404f0bd6c843c1a13d4f727ce9322eb3
+  Size: 289.00 B
+
+File: C:\Users\Raviraj\Downloads\quiz-game-start\.idea\quiz-game-start.iml
+  Hash: 1e1cd89fc7377fa777964e853668864679215194e5a1fe0c4fba9e3a59848491
+  Size: 325.00 B
+
+File: C:\Users\Raviraj\Downloads\quiz-game-start\.idea\workspace.xml
+  Hash: 13cd0d14df82e6b2be3e8725fa99636a3f3226e84b98d23cc2e15fe84740e8f6
+  Size: 2.23 KB
+
+File: C:\Users\Raviraj\Downloads\quiz-game-start\__pycache__\data.cpython-313.pyc
+  Hash: 4a837455d0dea8d15736289b6e74edb96b37177f09a3d57f1718eab0e6aad730
+  Size: 1.10 KB
+
+File: C:\Users\Raviraj\Downloads\quiz-game-start\__pycache__\question_model.cpython-313.pyc
+  Hash: f9469924706f4e81b8c032557cf3541f8fb178b01217dbedebf37ed2e9443f0e
+  Size: 572.00 B
+
+File: C:\Users\Raviraj\Downloads\quiz-game-start\__pycache__\quiz_brain.cpython-313.pyc
+  Hash: f7acd68dfa5d632a89306db4ea6bda793b17987f504707a5af10b6f4f787c18d
+  Size: 2.00 KB
+
+File: C:\Users\Raviraj\Downloads\SQL (OneShot)-20250918T192320Z-1-001\SQL (OneShot)\practiaesql1.sql
+  Hash: 6f2a4f17d03bcad45932a1a037a2859b84cb74a046cf23b9df8c5c137eb948f1
+  Size: 277.00 B
+
+File: C:\Users\Raviraj\Downloads\SQL (OneShot)-20250918T192320Z-1-001\SQL (OneShot)\SQL (notes) (1).pdf
+  Hash: 4f666db5acb95f61758e9fa893720d2be356617b7bc942a2e17e522f9c69fc72
+  Size: 3.32 MB
+
+File: C:\Users\Raviraj\Downloads\SQL (OneShot)-20250918T192320Z-1-001\SQL (OneShot)\SQL Notes by Apna College (1).pdf
+  Hash: f7d4fa6c667d3c15bbf768298c7f2677841c97da3f2710dc37302154d6a124fd
+  Size: 261.54 KB
+
+File: C:\Users\Raviraj\Downloads\Telegram Desktop\A star Algorithm.rtf
+  Hash: 45b967995f9bd9d85fb77311875934ef47f0f294caf2fff1dc5de9d4dda8bd28
+  Size: 3.91 MB
+
+File: C:\Users\Raviraj\Downloads\Telegram Desktop\ACE Scanner_2025_08_07.pdf
+  Hash: 84f10e80b29e1e28b8c2f01aea3fecebeea98355ea833cb32c583bdd0af4cae4
+  Size: 6.44 MB
+
+File: C:\Users\Raviraj\Downloads\Telegram Desktop\AI_Unit1_ppt.pptx
+  Hash: 2ba07d655a2c3d8e359b7936034bebc00f4c373886d44903d24c005aad757bde
+  Size: 2.02 MB
+
+File: C:\Users\Raviraj\Downloads\Telegram Desktop\Depth-First Search (DFS).docx
+  Hash: d2807dafebce76419b0b3252a29a6207428ebbe7310cdcaf2c5a060059395b33
+  Size: 56.15 KB
+
+File: C:\Users\Raviraj\Downloads\Telegram Desktop\Depth-Limited Search.docx
+  Hash: 60ad1ad7bf8c3f2486deefe5e69d5cf684f70369d97907731638dde5186db794
+  Size: 215.73 KB
+
+File: C:\Users\Raviraj\Downloads\Telegram Desktop\Final-AI-Lab Manual.pdf
+  Hash: 8b730039a7af49425cf1635f1f8383d0c4cdce5c8eb0e69ef98a6ed00d3c766b
+  Size: 1.99 MB
+
+File: C:\Users\Raviraj\Downloads\Telegram Desktop\Guide__ (1).pdf
+  Hash: 652c40512e03173ee7bf527cfd34263e90a53511fb2a2a2404806a7a93606652
+  Size: 175.17 KB
+
+File: C:\Users\Raviraj\Downloads\Telegram Desktop\Heuristic function.docx
+  Hash: 360e32ab47733774907e5e107c06dfac22dcc536362a280eb996174e1d410681
+  Size: 16.51 KB
+
+File: C:\Users\Raviraj\Downloads\Telegram Desktop\Iterative Deepening Search.docx
+  Hash: 3040129869ba135fc51580ba1bceb77b782b6216a6b218e742abba6192d31713
+  Size: 372.29 KB
+
+File: C:\Users\Raviraj\Downloads\Telegram Desktop\Local Search and Optimization Problems.docx
+  Hash: 368e360c7c4e9147cfa32f3f9c42a3c79b4a65ac2f0117a464d7de8a2c7b929a
+  Size: 212.81 KB
+
+File: C:\Users\Raviraj\Downloads\Telegram Desktop\OS_Unit2_Workbook_Answers.pdf
+  Hash: 7c3e1d244b40d54fa540a99c29b58e8bc0944b233312fb09c163c94e11c91220
+  Size: 3.11 KB
+
+File: C:\Users\Raviraj\Downloads\Telegram Desktop\Practical No 1 (A).pdf
+  Hash: ef98a4209da7416517a06b24767729980f55f9d4c2b39d6e3f1f27528425dc6f
+  Size: 110.11 KB
+
+File: C:\Users\Raviraj\Downloads\Telegram Desktop\Practical No 1 (B).pdf
+  Hash: f43972a29ced4292685808a59ffef6828bbbad95ae1d5f4e307ec33e2f39cbdf
+  Size: 263.12 KB
+
+File: C:\Users\Raviraj\Downloads\Telegram Desktop\Practical No 2.pdf
+  Hash: 12fb29116c8df9b55656dc8ae108e64bf4143b6068c1eb44061c17b90e22df6e
+  Size: 310.81 KB
+
+File: C:\Users\Raviraj\Downloads\Telegram Desktop\Practical No 4.pdf
+  Hash: 99c5bd9257a869a51c7a103a63d8e25787a22522f819557d8fd475c1272dfbd4
+  Size: 168.73 KB
+
+File: C:\Users\Raviraj\Downloads\Telegram Desktop\Practical No 7.pdf
+  Hash: 6f4bea81588aba15fe66c73759c94a577ea62161f070836f1ce33a6308885c34
+  Size: 297.80 KB
+
+File: C:\Users\Raviraj\Downloads\Telegram Desktop\Practical No 8.pdf
+  Hash: 4e2c643afedfc60103276a613b58137ec2d34323bd04955e1aeb1c51918ad41b
+  Size: 50.60 KB
+
+File: C:\Users\Raviraj\Downloads\Telegram Desktop\Question of ai.txt
+  Hash: 5f98031392e0123dd6a740551d1140d44558d726ca8a84668ffed459be41aeda
+  Size: 3.21 KB
+
+File: C:\Users\Raviraj\Downloads\Telegram Desktop\Search in Complex Environments.docx
+  Hash: 275e05d719d3972c756613e557fb785d700990c270361afd7a57b672e86e1514
+  Size: 983.94 KB
+
+File: C:\Users\Raviraj\Downloads\Telegram Desktop\sppu-ai-unit-2-Handwritten-notes (2).pdf
+  Hash: e0114377d944cb4a5effb820b5972cc5f17e426554304b8b70f80d4faef6df97
+  Size: 7.59 MB
+
+File: C:\Users\Raviraj\Downloads\Telegram Desktop\Uniform Cost Search (UCS).docx
+  Hash: 7ee4f4b8bee709d974e1c9ab62397d2d795653c623341724e0dc3013d9a95c38
+  Size: 12.76 KB
+
+File: C:\Users\Raviraj\Downloads\Telegram Desktop\Unit 01_Introduction to Value Education and Harmony in the.pdf
+  Hash: e30dde838f0ee1d8a2fb45a1bcefc7f99919f8ebff472ef878dda63eb83e7b73
+  Size: 4.75 MB
+
+File: C:\Users\Raviraj\Downloads\Telegram Desktop\Unit 02_Harmony in Family and Society.pdf
+  Hash: 74166e99fed0018c666112b0fa2c1d6dd9c1a27a75475e0ffb62a91ecdb1cfc1
+  Size: 5.00 MB
+
+File: C:\Users\Raviraj\Downloads\Telegram Desktop\Unit 4 DS.pdf
+  Hash: ce42dfd57b6f1751034c5b09764b93261591377b6f0ac1005905a1cff6b08d94
+  Size: 6.31 MB
+
+File: C:\Users\Raviraj\Downloads\Telegram Desktop\UNIT-I (1).pdf
+  Hash: a7c5f04817445f3c0d484cf78fe66bdbb61148a3873ae91d93cdca5ab95d4f18
+  Size: 2.46 MB
+
+File: C:\Users\Raviraj\Downloads\Telegram Desktop\voice sentiment analysis.txt
+  Hash: f714cb6c827fe5d2c567d41a60b62b407d2e89cde63ae070baaa2582d4b2aa59
+  Size: 4.34 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\.gitignore
+  Hash: fe718e7babb14f3cbad2d97f08889b9ce5215ed3fe0e43b2b8cfbfb3b9b844e8
+  Size: 253.00 B
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\bun.lockb
+  Hash: 570b2bffe5052345e4a55eddc0077d6cef9b44f618123e9d746f4230bab0f298
+  Size: 192.70 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\components.json
+  Hash: 9820835141c54e5b5dfbb68b3c3790db73c9ebfb967884ae3fccd058d698a1a6
+  Size: 414.00 B
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\eslint.config.js
+  Hash: c55264234fef783629810643d995cd522c3adaeb60e7157906310607292015a3
+  Size: 765.00 B
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\index.html
+  Hash: 806cc6368a6474771dfaeba91fc3cec827c71abc806ffe394e0d562410306439
+  Size: 914.00 B
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\package-lock.json
+  Hash: 44377fc7e4df80aa4c79b0dfe1c0cf33de6c4cd887d4d3f3740f48a64a42138a
+  Size: 235.47 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\package.json
+  Hash: 98768d086c2005b45759ba629280d3340d3cc9d5e58a232e8b064ceab3f4d5dd
+  Size: 2.65 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\postcss.config.js
+  Hash: e32657baf631d7c5f4dc67b4b2ee0ec8e7d5b3c41860e09cddce7c0377cd80bc
+  Size: 81.00 B
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\README.md
+  Hash: e71b78a47f61bb0d72993190da60f17a76bdb5cf21ea0a6462760d36c6a19fb9
+  Size: 2.09 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\tailwind.config.ts
+  Hash: ca21e4255ccf88e78cedec29f7ea2df60dff70df120deec96ad48ba90b09010c
+  Size: 3.34 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\tsconfig.app.json
+  Hash: 3d44641a0151484d5adb5c764a4766a8e31076d2fd557dbe8c6e1c87863058f7
+  Size: 652.00 B
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\tsconfig.json
+  Hash: 3a667cdf83b8335029de6380d1dc190d298d976df6c16259d562786ef13e3f07
+  Size: 369.00 B
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\tsconfig.node.json
+  Hash: a96b9ba5e40d95b92adf56431fdf9cbe25b5c2557621f0666615bff6889dfc50
+  Size: 481.00 B
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\vite.config.ts
+  Hash: fc927a322078d1af31b6d0fa1dd572b769e994882580429eb1efb0b721f9ab75
+  Size: 454.00 B
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\public\favicon.ico
+  Hash: 29a40d56580a5366083461297773dbf146ec043d1156f432f5472cb3487f506b
+  Size: 7.47 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\public\placeholder.svg
+  Hash: 64badf7aabda0b9630b87020ffb6095cb858ccbcf66b355c2aa08b1063954d3b
+  Size: 3.18 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\public\robots.txt
+  Hash: a3d27b3ca5ce32341fa9f96f01169b521b1657c05d1860c45d1e53a6258e9e8b
+  Size: 160.00 B
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\App.css
+  Hash: a0715e0a09edbd0fbde65816a75e0fa0fc8b314c5260c0768c19bf3aac22621a
+  Size: 606.00 B
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\App.tsx
+  Hash: 4e69ef9f71a824d0a6b0965300a4738f34e54a39d58433104162a61b6d072d49
+  Size: 871.00 B
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\index.css
+  Hash: 774d80f900d3fa6c06d3a43d77e486441fbd9e40de745558ec16f95d7a5ce8e4
+  Size: 5.29 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\main.tsx
+  Hash: c633525e3d3cf96bf7ccbb096074f6af64fc02f82b2339a4abb357ebc34441fd
+  Size: 161.00 B
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\vite-env.d.ts
+  Hash: 65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5
+  Size: 38.00 B
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\BSTControls.tsx
+  Hash: 800292c1e4e03d5ae1c6f9700774ff0c7c04fff250b67f9fbbdc7f68fb4d5a1a
+  Size: 5.59 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\BSTVisualization.tsx
+  Hash: 5ec8370a83bcf2efa6948f32c86b14f79d93cc497ed6368c048e04cea3b9f792
+  Size: 3.88 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\accordion.tsx
+  Hash: 9587b5ca80cf0aa68bc2a4e6baacebbe07eab14e1c66c6b6420033aeca9219d1
+  Size: 1.93 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\alert-dialog.tsx
+  Hash: c8b01137c7552e63c9ccf2c38ef92e5417bd6616b6980d56d3015db027465283
+  Size: 4.21 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\alert.tsx
+  Hash: 6352c232d36b2aeb20cce9692fecd98a472c8bb0b8c3f8a45446c433382e2da7
+  Size: 1.51 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\aspect-ratio.tsx
+  Hash: d72c73d629e37995a0a71647d851d68d6fdcd7ec120797f36ab83a8ee89f2cab
+  Size: 143.00 B
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\avatar.tsx
+  Hash: 4a8bc00e5514912c54d414e207266fa100906aec2754d590adcc8ccc46d4c5c9
+  Size: 1.33 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\badge.tsx
+  Hash: b851d9ba385c4d60de471c5f43da38067298bbcc3470807e992acb224041c75c
+  Size: 1.06 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\breadcrumb.tsx
+  Hash: e5589a54c1ed42101bb24cd67bbc72469fbfbe6b694c46e006424375ad77183e
+  Size: 2.62 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\button.tsx
+  Hash: 99e5091c618896c9a46eba931d23814039709f9a1d150c4ac99217c1bba044fd
+  Size: 1.80 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\calendar.tsx
+  Hash: 845a0b0fdec33d8d49ab8ed05dd29a12c10b5bbcf60f24d0b9fc0a731ab18621
+  Size: 2.50 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\card.tsx
+  Hash: bdfb74248321c52e89c2129d9d8088a56a3e33dd7850a7c9b0563a7b5ac937a0
+  Size: 1.74 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\carousel.tsx
+  Hash: 561cab7fcb619deed3532d027cbf18ef8e3ebae9def4206b0d36bd22b8474c3a
+  Size: 6.10 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\chart.tsx
+  Hash: a759d32aa240fa6e929f204b04252e45d6ae458558eebd37dccf4ae9e05ab5e2
+  Size: 9.75 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\checkbox.tsx
+  Hash: 178f8177bedb1704b4dd3e748f4826848981c8af43178c04e1a276a7f017cf1f
+  Size: 1.03 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\collapsible.tsx
+  Hash: fbe07841b794e0d7d08e87ddaaafadf1dc0c63ecc8389cd2c5b4a0a3f5500df1
+  Size: 320.00 B
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\command.tsx
+  Hash: 2b640fee593528d494ca19b2888db68a396a96950ea0bb6f1b50536e26e26019
+  Size: 4.71 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\context-menu.tsx
+  Hash: 2d294c5e421c41b817f1644f2d54bfdde628cffae2682e69ca504ae754739ad6
+  Size: 7.02 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\dialog.tsx
+  Hash: 8e755711b3fd5e8d7339baea7627da546293fe2df1a88775729c2857e0de4b57
+  Size: 3.67 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\drawer.tsx
+  Hash: 3739cdfc80503412db604efb3ac0149db5f7cd5fec18508839d18dec195720e1
+  Size: 2.87 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\dropdown-menu.tsx
+  Hash: b1ede0a4144b64853dc7ba62d184c09df479482eada86f936ce5b3d0b67a9a19
+  Size: 7.09 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\form.tsx
+  Hash: 7f6f3b157f0c08880937ae41d5e61647703c7163c3d8444656de711fb0576faf
+  Size: 3.92 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\hover-card.tsx
+  Hash: 8d606e166ef5f9bc4fc3efb1f6ce2f4bb376177a2c6fef16f67f87ad2d13d005
+  Size: 1.17 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\input-otp.tsx
+  Hash: a301658db5430d30108004cf05cb9469457a882f93dc057097f777ade4ca5423
+  Size: 2.12 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\input.tsx
+  Hash: aacef8933fe99ab553e12a82c874a23c97e2b5602eb6f00018454fa0a8d4f7f2
+  Size: 799.00 B
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\label.tsx
+  Hash: d5dc9497cbb28a5401b864bd44a15f010c302584fbe8e07e015dbe443f103753
+  Size: 696.00 B
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\menubar.tsx
+  Hash: 9a44756ba91e4c486b30574910b72f58c136c7a9281ccf0c13bf366962c7cdaf
+  Size: 7.68 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\navigation-menu.tsx
+  Hash: 92736fbbe66e31d1b981d10436f9048c76f4b91d8b89e93b679ef2eb54204770
+  Size: 4.91 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\pagination.tsx
+  Hash: ac9da1e191c3485524c1e8d8cdbe0b9fa4ea2729c9554f796e2516485c839260
+  Size: 2.62 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\popover.tsx
+  Hash: ee5f78ece57c9e8eb5f9b4186e2bb9ebe46b69b52f03f1edd9a601883bc64772
+  Size: 1.21 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\progress.tsx
+  Hash: bdc4847f05de3aea1276966e0df9b4a293297f0ca7d7b430a1cb16cf5626728f
+  Size: 765.00 B
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\radio-group.tsx
+  Hash: 995ec983735b204597f11ae5dd22ba0175dfc633da2ddecf222847bbca387adb
+  Size: 1.41 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\resizable.tsx
+  Hash: a31af34c14c7c86612d1c2e51c90da59e0edae37dab5210bc1dd2c91dc2f3edd
+  Size: 1.66 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\scroll-area.tsx
+  Hash: 998181a10164aa6e508210064ba61b2f772a92958d7bb2141867007f0ebd9783
+  Size: 1.57 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\select.tsx
+  Hash: a2b62120a033b36c8d6c4a1693aa9231645fa69251740e15eacec24c1eea4d82
+  Size: 5.44 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\separator.tsx
+  Hash: 6c271e740c3d7b54947bb727383e5355788f0176b7b683c3bb970cad9883dded
+  Size: 698.00 B
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\sheet.tsx
+  Hash: e7d726b34d0f3214f597a844c7f2c4fc869933f7433eddb74e7fd2eb92500be3
+  Size: 4.10 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\sidebar.tsx
+  Hash: 5754b54ecb6151d7a138426a44a1057a4937ac5a173dfbd1f596a6c9d75b851b
+  Size: 22.30 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\skeleton.tsx
+  Hash: a229c310b9cbcb01ddd5e580865a6f14a19061aff7f6a97ef82a40b6a83583a4
+  Size: 234.00 B
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\slider.tsx
+  Hash: b81a683197551322cd8f13653bc955ad4c3bca6fe62376d33acb2bcd04361d02
+  Size: 1.04 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\sonner.tsx
+  Hash: 720fa5658777a469a3096e2fbb59b8f3453c744aab53a35d9ad47c873177b4ca
+  Size: 877.00 B
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\switch.tsx
+  Hash: 99cda942c2d215d8f25dd33ae06ed1278bcf912b262ed0e907b04f35881ac507
+  Size: 1.12 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\table.tsx
+  Hash: fab18d9eeb84781f534330ff4b2c2cbe3a93f9bdf5c449debff2f682a83a4876
+  Size: 2.63 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\tabs.tsx
+  Hash: b313d08a8c85e586a282b615cf30ce0b6ec1eca3ea92149b731f14b4082f4d71
+  Size: 1.85 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\textarea.tsx
+  Hash: 2f5b24d28dc5c41817ca69653a396adcb2fe495200f8184777d086a62fc70461
+  Size: 751.00 B
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\toast.tsx
+  Hash: 8f4db67ae4633904c3cccee6629a1061472bb23f5368e5b7e72a306cc494f9d3
+  Size: 4.69 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\toaster.tsx
+  Hash: 600d661340ddc3ee7b5f9088684e1b3072cf60c9275b2f84bf4860dc29fe0fba
+  Size: 730.00 B
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\toggle-group.tsx
+  Hash: a3ea231230c8fff22ff6e0b457e71addf961fe1f80deaba0c80d17e649d34bf3
+  Size: 1.67 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\toggle.tsx
+  Hash: fb0f786bce638fd414f220e31ad3c902f5c6e25eee9c95ac955cacd50638d6ff
+  Size: 1.38 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\tooltip.tsx
+  Hash: bd9361649477cf9496f4b48415a2eafb9ae1ebca81af58a29b61b1516adc88c1
+  Size: 1.13 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\components\ui\use-toast.ts
+  Hash: d48c4c490e5101aa42ceed9b8ca49642d66152ba11daf7ee6c29bee0f5172c37
+  Size: 82.00 B
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\hooks\use-mobile.tsx
+  Hash: 21eff740f9e5c965c7f0782925a7e8f67ddfcdf0f58b6613550f99c3e1c454e9
+  Size: 576.00 B
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\hooks\use-toast.ts
+  Hash: 0602ac84d95719f2a27075ce60333db73128e09c0b07365dce7f9c77441c9d7c
+  Size: 3.84 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\lib\utils.ts
+  Hash: d1f1e0d62cb8d8d1e04c26e14de842d8a151f75812d81b046c65b5d1fe8e4b27
+  Size: 169.00 B
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\pages\Index.tsx
+  Hash: 359e9b277f3658b56d46697b55b22673420053f82be8a87c995d918e40882b1f
+  Size: 5.57 KB
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\pages\NotFound.tsx
+  Hash: 39e4568f7c7302db24bed7b919518dcd1de7eedbd7a2de56ea8df0ecf575985a
+  Size: 721.00 B
+
+File: C:\Users\Raviraj\Downloads\vibrant-tree-explorer-main\vibrant-tree-explorer-main\src\utils\bst.ts
+  Hash: acd3d7ce1ab4006a020e89553a1bc4e76fc6404193be659f6b028517b3441ea7
+  Size: 5.14 KB
+
+================================================================================
+DUPLICATE GROUPS
+================================================================================
+
+Hash: a51f2d6fb768219f43dfed5046fe417ff941fd6cddc5c1096b4f3b373ed01a88
+  Original (Kept): C:\Users\Raviraj\Downloads\os unit 1 workbook.pdf
+  Duplicates:
+    - C:\Users\Raviraj\Downloads\os unit 1 workbook (1).pdf (189.02 KB)
+
+Hash: d84ec153111f3ce96471d532d128140c648927f6042fec8398f864507668ff15
+  Original (Kept): C:\Users\Raviraj\Downloads\unit 2 question bank updated.pdf
+  Duplicates:
+    - C:\Users\Raviraj\Downloads\unit 2 question bank updated (1).pdf (686.38 KB)
+
+================================================================================
+ACTIONS TAKEN
+================================================================================
+
+Action: QUARANTINED
+  File: C:\Users\Raviraj\Downloads\os unit 1 workbook (1).pdf
+  Quarantine: C:\Users\Raviraj\Downloads\Duplicates_Quarantine\os unit 1 workbook (1).pdf
+  Size: 189.02 KB
+
+Action: QUARANTINED
+  File: C:\Users\Raviraj\Downloads\unit 2 question bank updated (1).pdf
+  Quarantine: C:\Users\Raviraj\Downloads\Duplicates_Quarantine\unit 2 question bank updated (1).pdf
+  Size: 686.38 KB
+
